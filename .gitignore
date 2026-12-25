@@ -1,0 +1,7 @@
+dist/
+*.sqlite*
+
+fineums-public/
+.env*
+node_modules/
+.vercel/

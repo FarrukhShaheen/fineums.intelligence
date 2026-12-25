@@ -1,0 +1,53 @@
+START WITH AUTOMATION.txt for this reporting update.
+
+FINE UMS   |   Developer handover   |   26 December 2026
+Live demo   https://fineums.vercel.app/
+Open Fine UMS.url on Windows or paste the address into your browser.
+
+This archive combines the University OS source export with the working Vercel
+homepage fix. It contains the code and fictional seed data. It does not include
+live database contents, Vercel account credentials or a Git history.
+
+KEEP THE WORKING SITE
+The working site needs no re-upload. Keep this archive as a private backup.
+For a new Vercel project, extract it and put the files at repository root.
+Keep fineums.html and vercel.json together. Use the project configuration in
+vercel.json and remove conflicting dashboard build or output overrides.
+The Vercel build copies fineums.html to fineums-public/index.html. The small
+root index.html belongs to the original server application. It is not the
+standalone Vercel homepage.
+
+WHERE DATA GOES
+The /service routes in vercel.json point to the existing University OS site.
+A new deployment using this configuration also points to that SAME shared
+demo database. Changes, including an admin reset, can affect other visitors.
+If the portal directory cannot be reached at startup, the demo runs locally.
+Check the banner. Local changes remain in that browser and are never synced.
+Retry shared connection to switch back. Use fictional records only.
+The browser fallback exposes application logic. Keep secrets out of it.
+
+EDIT AND TEST
+Extract all files. Install Node.js 24 and Python 3 (command python).
+Run commands from the extracted folder. No npm dependencies are needed.
+  npm test              Build and test the original server using in-memory SQLite
+  npm run dev           Run the server locally at http://127.0.0.1:3000/
+  npm run test:demo     Regenerate fineums.html and run local-mode logic tests
+  npm run build:demo    Regenerate fineums.html without running tests
+After editing, commit the updated source AND regenerated fineums.html.
+The Vercel build publishes the committed snapshot. A Sites edit alone will
+not update Vercel's frontend. Deploy compatible backend updates separately.
+For the original Sites build retain .openai/hosting.json from this archive.
+If GitHub browser upload omits that hidden folder, use Git to include it.
+The Vercel homepage build does not depend on the hidden folder.
+
+SOURCE MAP
+ui.js, styles.css, index.html     Portal layout, actions and server template
+catalog.js, model.js, domain.js    Registers, seed records, rules and permissions
+worker.txt, schema.sql, server.js  Shared service, schema and reusable actions
+build.py, local.cjs                Original worker build and local SQLite adapter
+build_demo.py                      Creates the standalone client with local fallback
+run.cjs, check.cjs                 Local fallback test adapter and workflow checks
+test.cjs, verify.js, TESTS.txt     Original verification resources
+README.md                          Original operating notes for the shared version
+
+The planned AI assistant and scheduled automation are not implemented.

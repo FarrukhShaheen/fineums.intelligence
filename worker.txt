@@ -1,0 +1,62 @@
+function seed(){
+ const d=initial();d.accounts={}
+ for(const role in portals){
+ const list=role==='teacher'?d.teachers:role==='student'?d.students:[null]
+ list.forEach((p,i)=>{let username=role+(p?String(i+1).padStart(2,'0'):'')
+ d.accounts[username]={username,role,person:p?.id||'',enabled:1,demo:true,version:'seed'}})}
+ return d
+}
+const encode=x=>new TextEncoder().encode(x)
+async function digest(pw,salt){
+ const key=await crypto.subtle.importKey('raw',encode(pw),'PBKDF2',false,['deriveBits'])
+ return btoa(String.fromCharCode(...new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',salt:encode(salt),iterations:100000,hash:'SHA-256'},key,256))))
+}
+export default {async fetch(request,env){
+ const req={url:new URL(request.url).pathname},db=env.DB
+ const send=(x,status=200)=>Response.json(x,{status,headers:{'Cache-Control':'no-store'}})
+ try{
+ if(Object.hasOwn(files,req.url))return new Response(files[req.url],{headers:{'Content-Type':(req.url==='/'?'text/html':req.url.endsWith('.js')?'application/javascript':'text/css')+'; charset=utf-8','Cache-Control':'no-cache'}})
+ if(req.url==='/portals'){
+ const d=seed()
+ return send(Object.fromEntries(Object.entries(portals).map(([r,[name,desc]])=>[r,{name,desc,accounts:Object.values(d.accounts).filter(x=>x.role===r).map(a=>[a.username,a.person?label(d,r==='student'?'students':'teachers',a.person):name])}])))
+ }
+ denied(request.method==='POST'&&request.headers.get('content-type')==='application/json')
+ const raw=await request.text();denied(raw.length<64000)
+ const b=JSON.parse(raw),t=b.term||'Fall 2026',sid=request.headers.get('x-session')||'',now=Date.now()
+ denied(M.terms.includes(t))
+ const sql=(q,...args)=>args.length?db.prepare(q).bind(...args):db.prepare(q)
+ let row
+ try{row=await sql('SELECT payload FROM campus WHERE id=1').first()}catch(err){await db.batch(ddl.map(x=>sql(x)))}
+ if(!row){await sql('INSERT OR IGNORE INTO campus VALUES(1,1,?)',JSON.stringify(seed())).run();row=await sql('SELECT payload FROM campus WHERE id=1').first()}
+ let d=JSON.parse(row.payload)
+ const user=n=>Object.hasOwn(d.accounts,n)?d.accounts[n]:null
+ const all=()=>Object.values(d.accounts).map(({username,role,person,enabled})=>({username,role,person,enabled}))
+ async function account(username,role,person,enabled,pw){
+ let a={...user(username),username,role,person,enabled,version:crypto.randomUUID()}
+ if(pw){a.demo=false;a.salt=crypto.randomUUID();a.hash=await digest(pw,a.salt)}
+ next.accounts[username]=a
+ }
+ /*STATE*/
+ if(req.url==='/logout'){await sql('DELETE FROM sessions WHERE token=?',sid).run();return send({})}
+ if(req.url==='/login'){
+ const u=user(b.username)
+ if(!u?.enabled||u.role!==b.role||!(u.demo?b.password==='Demo-'+u.username+'-26!':await digest(b.password,u.salt)===u.hash))return send({error:'Check the account or choose another demo login.'},401)
+ const token=crypto.randomUUID()
+ await db.batch([sql('DELETE FROM sessions WHERE expires<? OR token=?',now,sid),sql('INSERT INTO sessions VALUES(?,?,?,?)',token,u.username,now+3600000,u.version)])
+ return send({...state(u,t),token})
+ }
+ const session=await sql('SELECT * FROM sessions WHERE token=?',sid).first(),u=user(session?.username)
+ if(!session||!u?.enabled||session.expires<now||u.version!==session.version)return send({error:'Sign in again.'},401)
+ if(req.url==='/state')return send(state(u,t))
+ if(req.url==='/backup'){denied(u.role==='admin');return send({...d,accounts:all()})}
+ denied(b.rev===d.rev,'Another portal saved changes. Refresh before saving.')
+ let next=structuredClone(d),ref,action
+ if(req.url==='/reset'){denied(u.username==='admin');next=seed();next.rev=d.rev;ref='Campus';action='Reset demo'}else
+ /*ACTIONS*/
+ next.events.unshift({Date:new Date().toISOString(),User:u.username,Action:action,Record:ref});next.rev++
+ const result=await sql('UPDATE campus SET payload=?,rev=? WHERE id=1 AND rev=?',JSON.stringify(next),next.rev,d.rev).run()
+ denied(result.meta.changes===1,'Please refresh before saving.')
+ d=next
+ return send({...state(user(u.username),t),saved:ref})
+ }catch(e){return send({error:e.message},403)}
+}}

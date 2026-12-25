@@ -1,0 +1,1180 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>University OS · Pakistan Campus</title><style>:root{font-family:Inter,Arial,sans-serif;color:#17263e;background:#f4f7fa;font-size:14px;--nav:#11273d;--teal:#147c87;--muted:#62748a;--line:#e0e7ef}*{box-sizing:border-box}body{margin:0}button,input,select,textarea{font:inherit}button{cursor:pointer}button:disabled{opacity:.45;cursor:not-allowed}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #83d1d4;outline-offset:2px}.layout{display:grid;grid-template-columns:255px minmax(0,1fr);min-height:100vh}.sidebar{background:var(--nav);color:#cbd8e4;position:sticky;top:0;height:100vh;display:flex;flex-direction:column}.brand{display:flex;align-items:center;gap:11px;padding:24px 20px;border-bottom:1px solid #ffffff15}.brandmark{width:40px;height:40px;border-radius:12px;background:#2fb6b8;display:grid;place-items:center;color:#092437;font-size:24px;font-weight:800}.brand strong{color:white;font-size:19px;letter-spacing:-.6px}.brand small{display:block;font-size:11px;color:#a2b9cc;margin-top:3px}.nav{padding:15px 10px;overflow-y:auto;flex:1}.navgroup{font-size:10px;letter-spacing:1px;text-transform:uppercase;color:#829db4;padding:16px 10px 7px}.nav button{border:0;background:transparent;color:#cbd8e4;width:100%;text-align:left;padding:10px 9px;display:flex;align-items:center;gap:9px;border-radius:7px;font-size:12px;line-height:1.35}.nav button:hover,.nav button.active{background:#235064;color:#fff}.nav button.active{box-shadow:inset 3px 0 #39c7c6}.nav .icon{width:22px;text-align:center;font-size:16px;color:#7ed9d7}.sidefoot{padding:15px;border-top:1px solid #ffffff15;font-size:11px;line-height:1.6}.main{min-width:0}.topbar{height:68px;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 28px;background:white;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.breadcrumb{color:var(--muted);font-size:12px}.breadcrumb b{color:#25394f}.top-controls{display:flex;align-items:center;gap:12px}.top-controls label{font-size:11px;color:var(--muted)}.top-controls select{max-width:200px}.workspace{max-width:1600px;margin:auto;padding:30px 28px 50px}.header{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:22px}.eyebrow{font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:1.5px;color:#147c87;margin:0 0 8px}h1{font-size:30px;letter-spacing:-.9px;margin:0 0 7px}h2{font-size:17px;letter-spacing:-.2px;margin:0 0 8px}h3{font-size:14px;margin:0 0 8px}.sub{color:var(--muted);line-height:1.5;margin:0;font-size:13px}.badge{display:inline-flex;border-radius:999px;padding:4px 8px;background:#edf2f7;color:#425770;font-size:11px;font-weight:700;white-space:nowrap}.badge.good{background:#dcf6ed;color:#176a50}.badge.warn{background:#fff0d7;color:#97620e}.badge.bad{background:#fae4e5;color:#a72c39}.btn{padding:9px 13px;border:1px solid #d4dfe9;background:#fff;color:#28445d;border-radius:7px;line-height:1.3;font-weight:600;font-size:12px;white-space:nowrap}.btn:hover{background:#eff6f7}.btn.primary{background:var(--teal);color:white;border-color:var(--teal)}.btn.primary:hover{background:#106571}.btn.danger{color:#b43d42}.btn.sm{padding:6px 9px;font-size:11px}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.spacer{flex:1}.tabs{display:flex;gap:3px;border-bottom:1px solid var(--line);margin-bottom:18px;overflow-x:auto}.tabs button{padding:11px 13px;border:0;border-bottom:3px solid transparent;background:transparent;white-space:nowrap;color:#687e91;font-weight:600;font-size:13px}.tabs button.active{color:var(--teal);border-bottom-color:var(--teal)}.subtabs{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 20px}.subtabs button{padding:8px 10px;border:1px solid #dce6ec;background:#fff;border-radius:7px;color:#506778;font-size:12px}.subtabs button.active{background:#dceff0;border-color:#91c6ca;color:#116570;font-weight:700}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:20px}.metric,.panel{background:white;border:1px solid var(--line);border-radius:12px;box-shadow:0 3px 10px #193c5510}.metric{padding:17px}.metric .label{font-size:12px;color:var(--muted);margin-bottom:9px;display:flex;align-items:center;justify-content:space-between}.metric .number{font-size:25px;font-weight:800;letter-spacing:-.65px}.metric .note{font-size:11px;color:#748496;margin-top:6px}.panel{margin-bottom:18px;overflow:hidden}.panelhead{display:flex;justify-content:space-between;align-items:start;gap:12px;padding:18px;border-bottom:1px solid var(--line)}.panelbody{padding:18px}.two{display:grid;grid-template-columns:1.05fr .95fr;gap:16px}.tablewrap{overflow:auto;max-height:570px}table{border-collapse:collapse;width:100%;font-size:12px}th{text-align:left;background:#f2f6f9;color:#5b7187;font-size:11px;position:sticky;top:0;z-index:1;white-space:nowrap}td,th{padding:11px 13px;border-bottom:1px solid #edf1f5;vertical-align:top}td{max-width:320px;overflow-wrap:anywhere}tr:hover td{background:#f6fafb}.filters{padding:12px 18px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;border-bottom:1px solid var(--line)}input,select,textarea{border:1px solid #ccd8e2;border-radius:7px;padding:9px;background:white;color:#20344a;max-width:100%;min-width:0}textarea{min-height:84px;resize:vertical}.search{min-width:230px}.pagination{padding:12px 18px;display:flex;gap:8px;align-items:center;font-size:12px;color:#677a8b}.empty{padding:35px;text-align:center;color:#718398}.modal{position:fixed;inset:0;background:#0d233f70;z-index:30;display:grid;place-items:center;padding:20px}.dialog{width:min(780px,100%);max-height:92vh;overflow:auto;background:white;border-radius:15px;box-shadow:0 20px 60px #112d4960}.dialogheader{display:flex;justify-content:space-between;align-items:flex-start;padding:20px 22px;border-bottom:1px solid var(--line)}.dialogform{display:grid;grid-template-columns:1fr 1fr;gap:15px;padding:22px}.field{display:flex;flex-direction:column;gap:6px}.field label{font-size:12px;font-weight:700;color:#3b5267}.field.full{grid-column:1/-1}.dialogfooter{padding:14px 22px;border-top:1px solid var(--line);display:flex;justify-content:flex-end;gap:8px}.error{background:#fef0f0;color:#9b2f37;border:1px solid #f3c6c6;padding:10px 13px;border-radius:8px;margin:0 22px 12px;display:none}.notice{border-left:3px solid #147c87;background:#edf8f8;padding:12px 14px;margin-bottom:18px;color:#28576a;font-size:12px;line-height:1.5}.toast{position:fixed;right:24px;bottom:25px;background:#17394b;color:white;padding:13px 18px;border-radius:9px;z-index:50;box-shadow:0 6px 25px #0003}.bar{height:10px;border-radius:6px;background:#e5eef2;overflow:hidden;margin:7px 0 14px}.bar span{display:block;height:100%;background:#17929b;border-radius:6px}.quick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.quick button{text-align:left;padding:16px;border:1px solid #dce7ec;background:#fff;border-radius:10px;color:#23485b}.quick button:hover{background:#eaf6f6}.quick b{display:block;margin-bottom:5px}.quick small{color:#687e91}.hamb{display:none}.report-head{padding:18px}.print-only{display:none}@media(max-width:1000px){.layout{grid-template-columns:215px minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}.workspace{padding:24px 18px}.topbar{padding:0 18px}.breadcrumb{display:none}}@media(max-width:700px){.layout{display:block}.sidebar{display:none}.sidebar.open{display:flex;position:fixed;left:0;top:0;bottom:0;width:260px;z-index:20}.hamb{display:block}.topbar{height:auto;min-height:62px;padding:9px 12px}.top-controls{gap:5px;flex-wrap:wrap}.top-controls label{display:none}.top-controls select{max-width:142px}.workspace{padding:18px 12px}.header{flex-direction:column}h1{font-size:24px}.grid{gap:8px}.metric{padding:12px}.metric .number{font-size:21px}.quick{grid-template-columns:1fr}.dialogform{grid-template-columns:1fr}.search{min-width:100%}.panelhead{flex-wrap:wrap}.dialog{max-height:94vh}.modal{padding:8px}}@media print{body{background:white}.sidebar,.topbar,.header,.tabs,.subtabs,.filters,.pagination,.btn,.toast,.notice,.no-print,.metric,.quick{display:none!important}.layout{display:block}.workspace{padding:0}.panel{border:0;box-shadow:none}.tablewrap{max-height:none;overflow:visible}.print-only{display:block}.panelhead{padding:0 0 12px}table{font-size:10px}th,td{padding:6px;max-width:none}th{position:static}.panel{break-inside:auto}.dialog{box-shadow:none}}
+body{background:#f4f7fb;color:#132d45;font-family:"Segoe UI",Arial,sans-serif}.landing{max-width:1240px;margin:auto;padding:32px 36px}.mast{display:flex;align-items:center;gap:14px;margin-bottom:32px}.mast strong{font-size:20px;letter-spacing:-.6px}.hero{border-radius:20px;background:linear-gradient(113deg,#102844,#115368);color:white;padding:36px 40px;position:relative;overflow:hidden;margin-bottom:24px}.hero h1{font-size:36px}.hero p{color:#c7e3eb;margin:8px 0}.hero .eyebrow{color:#87d9cf}.hero:after{content:'';position:absolute;right:-30px;top:-130px;width:330px;height:330px;border:1px solid #ffffff38;border-radius:50%;box-shadow:0 0 0 25px #ffffff08,0 0 0 50px #ffffff08,0 0 0 75px #ffffff08}.portals{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.portal{text-align:left;border:1px solid #dae4ee;background:white;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:9px;color:#132d45;min-height:148px}.portal:hover{border-color:#158387;transform:translateY(-2px);box-shadow:0 5px 18px #12294712}.portal b{font-size:16px}.monogram{background:#e5f5f2;color:#0b706e;border-radius:10px;padding:9px;font-size:13px;font-weight:800;min-width:38px;text-align:center}.portal:nth-child(3n+2) .monogram{background:#edf0ff;color:#41589a}.portal .row{width:100%}.portal small{color:#596e83;font-size:13px;line-height:1.4}.login{max-width:440px;margin:8vh auto;background:white;padding:32px;border:1px solid var(--line);border-radius:16px}.login input{width:100%;margin:6px 0 18px}.login .primary{width:100%;padding:13px}.login h1{margin:20px 0}.error:not(:empty){display:block;margin:10px 0}.nav button{font-size:13px;padding:11px 12px}.sidebar .brand{padding:21px 16px}.brand strong{font-size:17px}.nav button.active{font-weight:600}.topbar{flex-wrap:wrap}.panelhead h2{margin-bottom:3px}td:first-child{white-space:nowrap;font-weight:600}td{min-width:90px;max-width:280px}.tablewrap{max-height:61vh}.metric .number{overflow-wrap:anywhere}.btn{font-size:13px}.field input,.field select{width:100%}.dialog input[readonly]{background:#edf2f7}.dialog .error{margin:10px 20px}.login label{font-weight:600}.navgroup{padding-top:6px}.wrap{overflow-wrap:anywhere}.dock{display:flex;align-items:center;gap:10px}.panelbody p{line-height:1.6}.sidefoot .btn{width:100%}.panelbody .quick button{overflow-wrap:anywhere}.reportprint{display:none}@media(max-width:980px){.portals{grid-template-columns:repeat(3,1fr)}}@media(max-width:700px){.portals{grid-template-columns:repeat(2,1fr);gap:8px}.landing{padding:18px 12px}.portal{padding:13px}.hero{padding:22px}.hero h1{font-size:27px}.topbar{position:static}.topbar .sub{display:none}.hero:after{display:none}.sidebar.open{width:min(90%,300px)}}@media print{body.printing #app,body.printing .modal{display:none!important}.reportprint{display:block!important}td,th{white-space:normal!important;min-width:0!important;overflow-wrap:anywhere}table{table-layout:fixed}@page{size:A4 landscape;margin:10mm}}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}.jump .btn{color:#105b63;border-color:#c3dede}.unit,.fund{display:flex;align-items:center;gap:14px;justify-content:space-between;border:0;border-bottom:1px solid #e9eff2;background:white;padding:11px 0;color:#203951;text-align:left;font-size:13px;width:100%}.unit:hover{background:#effafa}.unit small{display:block;color:#687c90;margin-top:4px}.unit span:first-child{width:46%}.unit b:last-child{min-width:68px;text-align:right}.track{height:7px;border-radius:6px;background:#e5eef2;flex:1;overflow:hidden}.track i{height:100%;display:block;background:#13978b}.fund b{white-space:nowrap}.metric .number{font-size:clamp(18px,2vw,26px)}#findReport{width:100%;margin-bottom:8px}.portal:first-child{background:#14344d;color:white}.portal:first-child small{color:#c3d9e4}.panelbody .unit:last-child{border:0}
+.directory{min-height:100vh;background:#f5f7fc;color:#102547;font:16px/1.45 "Segoe UI",Arial,sans-serif}
+.bound{width:min(1220px,91%);margin:auto}
+.directory button,.choice{border:0;background:none;color:inherit;padding:0;display:flex;align-items:center;gap:9px}
+.directory header{background:#0d2145;color:white}
+.directory header .bound{display:flex;height:72px;align-items:center;gap:13px}
+.brandmark{background:#3568f2;color:white;border-radius:11px;flex-shrink:0}
+.brandmark svg{width:28px;height:28px}
+.directory strong{font-size:22px;letter-spacing:-.7px}
+.demo{background:#193753;border:1px solid #325679;color:#d6fff6;border-radius:30px;padding:5px 12px;font-size:13px;display:flex;align-items:center;gap:8px}
+.demo:before{content:"";background:#48dfb3;width:8px;height:8px;border-radius:50%}
+.directory header button{margin-left:12px;padding-left:22px;border-left:1px solid #42516c;font-size:15px}
+.directory header button svg{width:20px}
+.banner{background:linear-gradient(105deg,#eff6ff,#d9ebff 65%,#bddaff);overflow:hidden;border-bottom:1px solid #cfdef2}
+.banner .bound{height:195px;position:relative;display:flex;align-items:center}
+.sky{position:absolute;right:-3%;width:56%;bottom:0;max-height:99%;pointer-events:none}
+.banner .bound div{position:relative}
+.banner h1{font-size:clamp(32px,3.4vw,50px);letter-spacing:-.045em;line-height:1.16;margin:0 0 11px;color:#0e244c}
+.banner p{margin:0;font-size:18px;color:#465e80}
+.tools,.tabs,.tools label,.cardfoot{display:flex;align-items:center}
+.tools{justify-content:space-between;gap:12px;margin:27px 0 22px}
+.tabs{gap:5px}
+.tabs button{padding:10px 16px;border-radius:9px;font-weight:600;color:#536580;font-size:15px;white-space:nowrap}
+.tabs button:hover{background:#e6edf9}
+.tabs button[aria-pressed=true]{color:white;background:#275ee5}
+.tools label{background:white;border:1px solid #d6dfec;border-radius:10px;padding:0 14px;gap:10px;color:#68809f;width:260px}
+.tools label:focus-within{outline:2px solid #4771ef}
+.tools input{width:100%;border:none;background:none;padding:12px 0;outline:0;font-size:15px}
+.tools svg{width:20px}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.cards article{display:flex;flex-direction:column;background:white;border-radius:16px;padding:21px;border:1px solid #dfe6f0;box-shadow:0 3px 7px #112c5706;transition:.18s}
+.cards article:hover{border-color:var(--accent);box-shadow:0 6px 19px #1433750e;transform:translateY(-2px)}
+.cards .role{gap:12px;font-size:19px;line-height:1.2;letter-spacing:-.45px;text-align:left}
+.role span{display:grid;place-items:center;height:46px;width:46px;border-radius:13px;flex-shrink:0;background:color-mix(in srgb,var(--accent) 11%,white);color:var(--accent)}
+.cards article p{font-size:14px;color:#556781;line-height:1.45;margin:14px 0 17px;flex:1}
+.cards .cred{border-top:1px solid #e8edf6;padding:15px 0 17px;flex-direction:column;align-items:start;gap:7px;width:100%;font-size:14px;line-height:1.4;color:#384b67}
+.cred span{display:flex;align-items:center;gap:10px;overflow-wrap:anywhere}
+.cred span:first-child{font-weight:600}
+.cred svg{width:17px;height:17px;color:#74859e}
+.cards .cred:hover,.cards .role:hover,.cards .more{color:var(--accent)}
+.cardfoot{gap:10px}
+.cards .enter{background:var(--accent);color:white;font-weight:600;border-radius:9px;justify-content:center;flex:1;height:41px;font-size:15px}
+.enter svg{width:18px}
+.cards .enter:hover{filter:brightness(.9)}
+.cards .more{font-size:14px;font-weight:600}
+.foot{text-align:center;padding:35px;color:#60718b;font-size:14px;margin:0}
+.picker{width:min(480px,93vw);color:#142847;border:0;border-radius:20px;padding:25px;font-size:16px}
+.picker::backdrop{background:#071b40a1}
+.picker input{width:100%}
+.choices{overflow:auto;max-height:49vh;margin:12px 0}
+.choice{flex-direction:column;align-items:flex-start;background:#f0f6ff;border-radius:9px;padding:12px;margin-bottom:7px;width:100%;text-align:left}
+.choice:hover{background:#dbeaff}
+.choice span{color:#335687;font-size:14px}
+.nav button{font-size:14px}.nav button.active{background:#2857c4}.btn.primary{background:#255cd5}.metric{border-top:3px solid #3769e6}.metric:nth-child(even){border-color:#0d9a8b}
+@media(max-width:1140px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}.tabs button{padding:10px}.sky{right:-7%}}
+@media(max-width:930px){.tools{align-items:stretch;flex-direction:column-reverse}.tools label{width:100%}.tabs{overflow:auto}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.banner p{max-width:350px}.banner .bound{height:165px}}
+@media(max-width:640px){.directory header .bound{gap:8px;height:62px}.directory strong{font-size:18px}.directory header button span{display:none}.directory header button{margin:0;padding-left:8px}.demo{font-size:12px;padding:4px 8px}.banner .bound{height:205px;align-items:start;padding-top:22px}.banner p{font-size:15px}.sky{height:105px;width:auto;right:-12%}.cards{grid-template-columns:1fr;gap:13px}.tools{margin:17px 0 13px}.tabs button{font-size:14px}.cards article{padding:18px}.cards article p{margin:10px 0}.cards .cred{padding:12px 0}.brandmark{width:34px;height:34px}.banner h1{margin-bottom:6px}}
+
+.fiPanel{background:white;border:1px solid #cbdfeb;border-radius:15px;margin:0 0 18px;overflow:hidden;box-shadow:0 4px 14px #19375008}
+.fiHead,.fiToggle,.fiActions,.fiChoices,.fiAsk,.fiSchedule{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+.fiHead{justify-content:space-between;background:#edf6fc;padding:12px 16px}
+.fiToggle,.fiChoices button,.fiFlag{cursor:pointer;border:0;background:transparent;color:#153859;font:inherit;padding:4px}
+.fiIcon{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:#164f85;color:white;font-size:18px}
+.fiOpen,.fiIntro,.fiSchedule,.fiCount,.fiBody small{color:#516a80;font-size:12px}
+.fiFlag,.fiChoices button{background:white;border:1px solid #bdd4e1;border-radius:20px;padding:7px 12px;font-size:13px;text-align:left}
+.fiFlag{color:#09635b;font-weight:600}
+.fiChoices button:hover,.fiFlag:hover{background:#daf0f0}
+.fiBody{padding:18px}.fiAsk,.fiActions,.fiSchedule:not(:empty){margin:12px 0}
+.fiPanel input{flex:1 1 185px;min-width:0;width:100%;border:1px solid #a9c0d0;border-radius:9px;padding:11px}
+.fiResult{border-top:1px solid #dae5ec;margin-top:18px;padding-top:15px}
+.fiResult h2{margin:7px 0}.fiTable .tablewrap{max-height:340px;overflow:auto}
+.fiChart{background:#f5f9fc;padding:12px 16px;border-radius:12px;font-size:12px}
+.fiChart div{display:grid;grid-template-columns:minmax(75px,30%) 1fr auto;gap:12px;align-items:center;margin-top:8px;overflow-wrap:anywhere}
+.fiChart i,.fiChart em{display:block;background:#dce8f2;height:8px;border-radius:6px}
+.fiChart em{background:#127f80}.fiActions .btn:disabled{opacity:.5}
+ #mode{background:#163864;text-align:center;color:white;font:13px/2 system-ui}#mode button{color:white;background:none;text-decoration:underline;border:none;cursor:pointer}@media print{#mode{display:none}}</style></head><body><div id="mode">Connecting to University OS…</div><div id="app">Opening university portals…</div><script>const localAPI=(()=>{
+const window={};
+window.ORIGINAL = {"hierarchy":{"1":[["Application portal","Applicant profiles","Entry test and equivalence","Merit and seat allocation","Challans and payments","Roll numbers","Semester registration","Degree clearance"],["nust","axess"]],"2":[["Programme structures","Credit rules","Course catalogue","Semester offerings","Faculty allocation","CLO–PLO mapping","Outcome attainment"],["nust","lums"]],"3":[["Exam date sheets","Venue and seating","Blind marking","Grade policy","GPA and CGPA","Result publication","Academic standing","QR transcripts","Verification log"],["nust","axess"]],"4":[[["Lecture repository","Course title|Resource title|Resource URL:url","Draft|Published","Course Content Completion"],["Assignments","Assignment title|Course code|Deadline:datetime-local|Instructions","Draft|Open|Locked","Assignment Deadlines & Submissions"],["Quizzes","Quiz title|Course code|Question|Answer key","Draft|Published|Closed","Quiz Activity"],["Attendance","Student roll number|Course code|Sessions held:int|Sessions attended:int","Recorded|Reviewed","Short-Attendance Barred List"],["Discussions","Thread title|Course code|Message","Open|Resolved","Discussion Activity"]],["lms","lums"]],"5":[[["Risk alerts","Student roll number|Reason|Term GPA:num|Attendance %:num","Open|Assigned|Resolved","At-Risk Intervention Log"],["Advisor allocation","Student roll number|Advisor|Programme","Pending|Assigned","Advisor Allocation Report"],["Advising meetings","Meeting topic|Student roll number|Advisor|Meeting date:date|Notes","Scheduled|Completed|Follow-up","Meeting & Follow-up Log"],["Add/drop requests","Student roll number|Course code|Requested change|Reason","Submitted|Approved|Rejected","Course Change Decisions"]],["lums","axess"]],"6":[[["Semester challans","Student roll number|Tuition:pkr|Lab:pkr|Library:pkr|Transport:pkr|Due date:date","Issued|Paid|Cancelled","Daily Fee Collection & Aging"],["Scholarships & waivers","Student roll number|Award type|Approved amount:pkr|Funding source","Submitted|Approved|Rejected","Scholarship Disbursement Ledger"],["General ledger","Journal reference|Debit account|Credit account|Amount:pkr","Draft|Posted|Reversed","General Ledger"],["Department budgets","Department|Approved budget:pkr|Actual expenditure:pkr","Draft|Approved|Closed","Budget vs. Actual Variance"],["Bank reconciliation","Receipt reference|Statement reference|Received amount:pkr","Unmatched|Matched","Bank Reconciliation"]],["nust","axess","analytics"]],"7":[[["Job requisitions","Position title|Department|Vacancies:int|Appointment track","Requested|Approved|Rejected","Recruitment Pipeline"],["Recruitment & appointment","Candidate name|Position|Qualification|TTS / BPS / contract|Contract end:date","Shortlisted|Appointed|Rejected","Faculty Profile & Contract Expiry"],["Attendance & leave","Employee ID|Leave type|From:date|To:date","Submitted|Approved|Rejected","Leave & Absenteeism Summary"],["Performance appraisal","Employee ID|Reviewer|Performance score:num|Review date:date","Draft|Reviewed|Finalised","Appraisal Tracker"],["Monthly payroll","Employee ID|Basic pay:pkr|PhD allowance:pkr|House rent:pkr|Tax deduction:pkr","Draft|Approved|Paid","Monthly Salary Sheet & Bank Advice"]],["axess"]],"8":[[["Inward & outward dak","Subject|Direction|Sender or recipient|Received date:date","Registered|Routed|Dispatched","Dak Register"],["Note sheets","Subject|Department|Note","Clerk|Assistant Registrar|Registrar|Vice Chancellor|Approved|Rejected","File Movement Audit & Turnaround"],["Circulars & office orders","Subject|Audience|Effective date:date|Message","Draft|Approved|Published","Circulars & Office Order Register"],["Records archive","File reference|Classification|Retention until:date","Active|Archived","Archive Register"]],[]],"9":[[["Role permission matrix","Role name|Module|Permission set","Draft|Active|Revoked","Role Permission Audit"],["User accounts","User reference|Department|Assigned role","Invited|Active|Suspended","User Access Register"],["Sessions & access logs","Session reference|User reference|Origin","Active|Signed out|Revoked","Security Access Log"],["Password reset requests","User reference|Request channel","Requested|Reviewed|Closed","Reset Request Audit"]],["axess"]],"10":[[["Facility booking","Event name|Room|Start:datetime-local|End:datetime-local","Requested|Confirmed|Cancelled","Facility Utilisation"],["Hostel allotment","Student roll number|Hostel|Room|Mess dues:pkr","Requested|Allotted|Checked out","Hostel Occupancy & Mess Dues"],["Transport passes","Student roll number|Route|Valid until:date|Pass fee:pkr","Requested|Issued|Expired","Transport Pass Register"],["Campus events","Event title|Venue|Event date:date","Proposed|Scheduled|Completed","Campus Calendar"]],["hostel","nust"]],"11":[[["Research proposals","Proposal title|Principal investigator|Sponsor|Requested budget:pkr","Draft|Submitted|Awarded|Rejected","Proposal Pipeline"],["Ethics review","Protocol title|Investigator|Review category","Submitted|Under review|Approved|Rejected","Ethics Decisions"],["Publications","Publication title|Author|Index or category|DOI","Submitted|Verified","Publications by Category"],["Grant utilisation","Grant title|Grant holder|Award:pkr|Expenditure:pkr","Active|Closed","Active Grants & Expenditure"],["Thesis milestones","Thesis title|Student roll number|Supervisor|Milestone date:date","Planned|Submitted|Complete","Thesis Progress"]],["nust","oxford","grants","analytics"]],"12":[[["Self-assessment reports","Programme|Review body|Evidence link:url","Draft|Submitted|Reviewed","Self-Assessment Readiness"],["Institutional scorecard","Indicator|Owner|Score:num|Target:num","Open|Reviewed|Closed","Institutional Performance Scorecard"],["Faculty and student ratios","Programme|Students:int|Faculty:int","Recorded|Reviewed","Student-to-Faculty Ratios"],["Corrective actions","Action title|Owner|Due date:date","Open|In progress|Closed","Corrective Action Log"]],["qa"]],"13":[[["ISBN catalogue","Book title|ISBN|Author|Shelf location","Available|Reserved|Withdrawn","Annual Stock Verification"],["Circulation","Book title|Borrower roll number|Barcode|Due date:date","Issued|Returned","Overdue Books & Fines"],["Holds & renewals","Book title|Borrower roll number|Request type","Requested|Approved|Rejected","Holds and Renewals"],["Digital resources","Resource title|Provider|Resource URL:url","Available|Expired","Digital Resource Register"]],["library","nust"]],"14":[[["Menus & allergens","Menu item|Nutrition notes|Allergens|Unit price:pkr","Planned|Available|Sold out","Daily Menu"],["POS billing","Menu item|Quantity:int|Unit price:pkr","Open|Paid|Voided","Daily POS Sales"],["Kitchen batch tracking","Batch reference|Menu item|Produced units:int|Wasted units:int","Prepared|Served|Disposed","Kitchen Wastage & Consumption"],["Ingredient stock","Ingredient name|Units on hand:num|Reorder point:num","Recorded|Reordered","Ingredient Stock"]],["hostel"]],"15":[[["Purchase requisitions","Request title|Department|Estimated value:pkr","Submitted|Approved|Rejected","Purchase Requisition Register"],["Tenders & RFQs","Tender title|Requisition reference|Closing date:date","Draft|Published|Closed","Tender Status"],["Comparative statements","Tender reference|Supplier|Quoted amount:pkr|Evaluation notes","Draft|Evaluated|Recommended","Bid Evaluations"],["Purchase orders","Order title|Approved requisition|Supplier|Order value:pkr|Units ordered:int","Draft|Issued|Fulfilled","Pending Purchase Orders"],["Vendor register","Vendor name|Service category|Performance score:num","Pending|Approved|Blacklisted","Vendor Performance & Blacklist Log"]],["buy","analytics"]],"16":[[["Fixed asset register","Asset name|Asset tag|Department|Acquisition value:pkr|Useful life years:int","Registered|In use|Retired","Department Fixed Asset Register"],["Stock catalogue","Item name|Location|Units on hand:int|Reorder point:int","Available|Reordered","Low-Stock Reorder Report"],["Stock issue vouchers","Item name|Department|Quantity:int","Requested|Issued|Returned","Stock Issue Log"],["Depreciation","Asset tag|Cost:pkr|Residual value:pkr|Useful life years:int","Draft|Posted","Depreciation Schedule"]],["receive"]],"17":[[["Goods received notes","Purchase order reference|Item|Ordered units:int|Received units:int","Received|Discrepancy|Reconciled","GRN vs. PO Discrepancy"],["Stock transfers","Item name|Origin|Destination|Quantity:int","Requested|Dispatched|Received","Inter-Departmental Stock Transfer Log"],["Deliveries & fleet","Delivery reference|Vehicle|Destination|Delivery date:date","Planned|In transit|Delivered","Delivery & Fleet Log"]],["receive","buy"]],"18":[[["Graduate directory","Graduate name|Degree|Graduation year:int|Employer","Pending|Verified","Graduate Directory"],["Careers & placements","Job title|Employer|Role type|Closing date:date","Open|Closed|Filled","Alumni Employment & Industry Placement"],["Mentorship","Mentor name|Mentee|Industry","Requested|Matched|Complete","Mentorship Match Register"],["Endowment & donations","Donor name|Fund|Contribution:pkr","Pledged|Received","Endowment Fund Collection"]],["career","nust"]],"19":[[["Dropout risk review","Student roll number|Attendance %:num|CGPA:num|Fee days overdue:int","Flagged|Reviewed|Overridden","High-Risk Student Review"],["Policy knowledge base","Question|Approved response|Policy source URL:url","Draft|Approved|Retired","Policy Answer Register"],["Document review","Document reference|Extracted value|Reviewer|Review notes","Queued|Approved|Rejected","Document Verification Audit"],["Model oversight","Model name|Evaluated cases:int|Correct results:int|Override reason","Proposed|Reviewed|Retired","Model Accuracy & Human Override Audit"]],[]],"20":[["Institutional dashboards","Enrollment analytics","Finance and budgets","Faculty profiles","Results analytics","Approval queue","Cross-module reports"],["analytics","axess"]]},"seeds":{"4":[["CS101","Week 1 lecture","https://cs50.harvard.edu/x/"],["Programming exercise","CS101","2026-12-15T16:00","Submit an annotated programme."],["Variables and types","CS101","Which type stores a whole number?","integer"],["CS-26-0142","CS101",12,8],["Lab support","CS101","What is the lab revision schedule?"]],"5":[["CS-26-0142","Attendance below course threshold",2.8,67],["CS-26-0142","Dr. Sana Tariq","BS Computer Science"],["Academic progress","CS-26-0142","Dr. Sana Tariq","2026-11-19","Review recent attendance."],["CS-26-0142","CS101","Add","Timetable change"]],"6":[["CS-26-0142",75000,6000,2500,4000,"2026-12-15"],["CS-26-0142","Need-based waiver",20000,"Student support"],["JRN-1001","Bank","Tuition income",87500],["School of Computing",15000000,10400000],["REC-105","BANK-285",87500]],"7":[["Assistant Professor","Computing",2,"TTS"],["Mariam Tariq","Assistant Professor","PhD Computer Science","TTS","2027-08-31"],["EMP-033","Annual leave","2026-12-02","2026-12-04"],["EMP-033","Dean",85,"2026-11-10"],["EMP-033",150000,20000,45000,18000]],"8":[["Visit confirmation","Inward","Partner institution","2026-11-10"],["Research lab refurbishment","Engineering","Request administrative clearance for planned works."],["Winter examination circular","All students","2026-12-01","Review the date sheet before examinations."],["ARC-106","Academic records","2030-12-31"]],"9":[["Registrar","Admissions","Read and process applications"],["U-102","Registrar Office","Registrar"],["SES-100","U-102","Campus network"],["U-102","IT service desk"]],"10":[["Robotics showcase","Auditorium","2026-12-01T09:00","2026-12-01T12:00"],["CS-26-0142","Women’s Residence A","A-204",8200],["CS-26-0142","Route 4","2026-12-31",4500],["Orientation briefing","Library Hall","2026-12-03"]],"11":[["Campus energy study","Dr. Hira Javed","Research Fund",2500000],["Campus energy survey","Dr. Hira Javed","Expedited"],["Campus energy modelling","Dr. Hira Javed","Scopus","10.0000/example"],["Engineering lab upgrade","Dr. Hira Javed",2500000,950000],["Applied forecasting","DS-26-0146","Dr. Hira Javed","2026-12-15"]],"12":[["BS Computer Science","Programme review panel","https://example.org/evidence"],["Review completion","Quality Office",82,90],["BS Computer Science",480,24],["Update course review evidence","School of Computing","2026-12-03"]],"13":[["Introduction to Algorithms","9780262046305","Thomas H. Cormen et al.","QA-302"],["Introduction to Algorithms","CS-26-0142","BK-00325","2026-11-03"],["Introduction to Algorithms","CS-26-0142","Renewal"],["Research journals","University Library","https://doaj.org/"]],"14":[["Chicken rice bowl","High protein","Milk",350],["Chicken rice bowl",3,350],["BATCH-101","Chicken rice bowl",90,7],["Rice (kg)",18,20]],"15":[["Lab computers","School of Computing",2200000],["Lab workstations RFQ","M15-01-DEMO","2026-12-03"],["M15-02-DEMO","Campus Tech Supply",2150000,"Meets configuration requirements"],["Lab workstations","M15-01-DEMO","Campus Tech Supply",2150000,20],["Campus Tech Supply","IT hardware",88]],"16":[["Lab workstation","AST-201","School of Computing",107500,5],["Patch cables","Central store",8,20],["Patch cables","Computing Lab",4],["AST-201",107500,7500,5]],"17":[["M15-04-DEMO","Lab workstation",20,18],["Patch cables","Central store","Computing Lab",4],["DLV-041","Campus van 02","Computing Lab","2026-12-02"]],"18":[["Saad Bashir","BS Electrical Engineering",2023,"Engineering firm"],["Graduate analyst","Analytics firm","Full time","2026-12-05"],["Saad Bashir","Final-year engineering student","Energy"],["Graduate cohort 2016","Student support endowment",250000]],"19":[["CS-26-0142",67,2.1,21],["Where do I request a transcript?","Open Examinations → Transcript to view published records.","https://example.org/academic-policy"],["DOC-101","Matric result: 92%","Registrar Office","Compare against the uploaded certificate."],["Student support triage",100,87,"Attendance record corrected"]]},"groups":[["Student & Academic Core",[[1,"Admissions & Student Lifecycle","Users"],[2,"Academic & Curriculum","BookOpen"],[3,"Examination & Results","ClipboardCheck"],[4,"Learning Management","MonitorPlay"],[5,"Academic Advising","MessagesSquare"]]],["Administration, HR & Finance",[[6,"Finance & Accounts","Wallet"],[7,"Human Resources & Payroll","Contact"],[8,"Paperless e-Office","Files"],[9,"Admin & User Management","Shield"]]],["Operations, Campus & Compliance",[[10,"Campus Management","Building2"],[11,"Research & Grants","FlaskConical"],[12,"Accreditation Compliance","BadgeCheck"],[13,"Library Management","Library"],[14,"Cafeteria & Food Services","Utensils"]]],["Procurement & Supply Chain",[[15,"Procurement Management","ShoppingCart"],[16,"Inventory Management","Boxes"],[17,"Supply Chain Management","Truck"]]],["Engagement & Intelligence",[[18,"Alumni & Development","Handshake"],[19,"AI Use Cases","Sparkles"],[20,"Executive BI Dashboard","LayoutDashboard"]]]]};
+;
+(function(root){
+'use strict';
+const terms=['Spring 2026','Fall 2026'], programs=['BS Computer Science'], departments=['School of Computing','Registrar Office','Finance Office','Human Resources','Campus Operations'], statuses=['Active','Inactive'];
+const F=(key,label,type='text',extra={})=>({key,label,type,...extra});
+const select=(k,l,options)=>F(k,l,'select',{options}); const ref=(k,l,table)=>F(k,l,'ref',{table});
+const num=(k,l,max,step=1)=>F(k,l,'number',{min:0,max,step}); const money=(k,l)=>num(k,l,undefined,0.01);
+const date=(k,l)=>F(k,l,'date'); const term=()=>select('term','Semester',terms);
+const S=(key,title,fields,states=['Draft','Approved','Rejected'],report=title+' report',extra={})=>({key,title,fields,states,report,...extra});
+const schemas={
+1:[
+S('applications','Applications & merit',[F('name','Full name'),F('email','Email','email'),F('phone','Phone'),select('program','Programme',programs),term(),num('matric','Matric %',100,.01),num('inter','Intermediate %',100,.01),num('test','Entry test %',100,.01)],['Submitted','Verified','Offered','Rejected','Admitted'],'Merit list',{calc:'merit'}),
+S('students','Student directory',[F('name','Full name'),F('email','Email','email'),F('phone','Phone'),select('program','Programme',programs),select('gender','Gender',['Female','Male','Other']),F('guardian','Guardian name'),date('admitted','Admission date')],statuses,'Student master register',{global:true}),
+S('registrations','Semester registration',[ref('student','Student','students'),term(),select('section','Section',['A','B']),date('registered','Registration date')],['Pending','Registered','Withdrawn'],'Semester enrolment register'),
+S('clearance','Degree clearance',[ref('student','Student','students'),term(),F('notes','Clearance notes','textarea')],['Requested','Cleared','Rejected'])
+],
+2:[
+S('programmes','Programme structure',[F('name','Programme name'),F('department','Department'),num('years','Duration (years)',8),num('credits','Required credits',240)],statuses,'Programme structure',{global:true}),
+S('subjects','Subject catalogue',[F('code','Subject code'),F('name','Subject name'),num('credits','Credit hours',6),F('clo','Course learning outcome'),F('plo','Programme learning outcome')],statuses,'Subject catalogue',{global:true}),
+S('offerings','Semester offerings & faculty allocation',[ref('subject','Subject','subjects'),ref('teacher','Teacher','teachers'),term(),F('room','Classroom'),select('day','Day',['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday']),F('time','Start time','time')],['Planned','Open','Closed'],'Timetable & faculty allocation'),
+S('outcomes','Outcome attainment',[ref('offering','Semester offering','offerings'),term(),num('attainment','CLO attainment %',100,.01),num('target','Target %',100,.01)],['Draft','Reviewed'])
+],
+3:[
+S('exams','Exam date sheet',[ref('offering','Semester offering','offerings'),term(),select('kind','Exam type',['Midterm','Final']),date('date','Exam date'),F('time','Time','time'),F('venue','Venue'),num('capacity','Seats',1000)],['Draft','Scheduled','Completed'],'Exam date sheet'),
+S('grades','Marks & results',[ref('student','Student','students'),ref('offering','Semester offering','offerings'),term(),num('quiz','Quiz / 10',10,.01),num('assignment','Assignment / 10',10,.01),num('mid','Midterm / 30',30,.01),num('final','Final / 50',50,.01)],['Draft','Published'],'Result register',{calc:'grade'}),
+S('transcripts','Transcripts & academic standing',[ref('student','Student','students'),term()],['Requested','Issued'],'Transcript register',{calc:'transcript'}),
+S('seating','Exam venue & seating',[ref('exam','Scheduled exam','exams'),ref('student','Student','students'),term(),F('seat','Seat number')],['Reserved','Confirmed'],'Exam seating plan'),
+S('policies','Grade policy',[F('letter','Letter grade'),num('minimum','Minimum marks',100),num('points','Grade points',4,.01)],statuses,'Grade policy',{global:true})
+],
+4:[
+S('attendance','Student attendance',[ref('student','Student','students'),ref('offering','Semester offering','offerings'),term(),num('held','Sessions held',200),num('attended','Sessions attended',200)],['Recorded','Reviewed'],'Attendance and shortage register',{calc:'attendance'}),
+S('lectures','Lecture repository',[ref('offering','Semester offering','offerings'),term(),F('name','Lecture title'),F('url','Resource URL','url'),F('notes','Lecture notes','textarea')],['Draft','Published']),
+S('assignments','Assignments',[ref('offering','Semester offering','offerings'),term(),F('name','Assignment title'),date('due','Deadline'),F('notes','Instructions','textarea')],['Draft','Open','Locked']),
+S('submissions','Assignment submissions',[ref('assignment','Assignment','assignments'),ref('student','Student','students'),term(),F('answer','Submission','textarea'),num('marks','Marks / 10',10,.01)],['Submitted','Graded'],'Assignment submissions'),
+S('quizzes','Quizzes',[ref('offering','Semester offering','offerings'),term(),F('name','Question'),F('answer','Answer key')],['Draft','Published','Closed']),
+S('attempts','Quiz attempts',[ref('quiz','Quiz','quizzes'),ref('student','Student','students'),term(),F('answer','Student answer')],['Submitted','Reviewed'],'Quiz attempts',{calc:'quiz'}),
+S('discussions','Discussions',[ref('offering','Semester offering','offerings'),term(),F('name','Thread title'),F('notes','Message','textarea')],['Open','Resolved'])
+],
+6:[
+S('invoices','Fee challans',[ref('student','Student','students'),term(),money('tuition','Tuition (PKR)'),money('lab','Lab (PKR)'),money('library','Library (PKR)'),money('transport','Transport (PKR)'),date('due','Due date')],['Issued','Cancelled'],'Fee challan & outstanding report',{calc:'invoice'}),
+S('payments','Fee collection',[ref('invoice','Fee challan','invoices'),date('date','Receipt date'),money('amount','Payment (PKR)'),select('method','Method',['Bank transfer','Cash','Online']),F('reference','Receipt / bank reference')],['Received','Voided'],'Fee receipt register',{calc:'payment'}),
+S('waivers','Scholarships & waivers',[ref('invoice','Fee challan','invoices'),money('amount','Waiver amount (PKR)'),F('reason','Reason')],['Submitted','Approved','Rejected'],'Scholarship ledger'),
+S('journals','General ledger',[term(),date('date','Posting date'),F('name','Narration'),select('debit','Debit account',['Bank','Salary expense','Operating expense','Receivables','Equipment']),select('credit','Credit account',['Bank','Tuition income','Payables','Donations','Capital']),money('amount','Amount (PKR)')],['Draft','Posted','Reversed'],'Manual general ledger'),
+S('budgets','Department budgets',[select('department','Department',departments),term(),money('budget','Approved budget (PKR)'),money('actual','Other operating expenditure (PKR)')],['Draft','Approved','Closed'],'Budget variance',{calc:'budget'}),
+S('reconciliation','Bank reconciliation',[ref('payment','Receipt','payments'),F('reference','Bank statement reference'),money('amount','Bank amount (PKR)'),date('date','Reconciliation date')],['Unmatched','Matched'],'Bank reconciliation')
+],
+7:[
+S('teachers','Faculty / employee directory',[F('name','Full name'),F('email','Email','email'),F('phone','Phone'),select('department','Department',departments),F('designation','Designation'),F('qualification','Qualification'),date('joined','Joining date'),money('basic','Basic monthly pay (PKR)')],statuses,'Faculty profile register',{global:true}),
+S('requisitions','Job requisitions',[F('name','Position title'),select('department','Department',departments),num('vacancies','Vacancies',100),F('track','Appointment track')],['Requested','Approved','Rejected']),
+S('candidates','Recruitment & appointment',[F('name','Candidate name'),ref('requisition','Job requisition','requisitions'),F('qualification','Qualification'),F('track','Appointment track'),date('end','Contract end')],['Shortlisted','Appointed','Rejected']),
+S('staffAttendance','Employee attendance',[ref('teacher','Employee','teachers'),date('date','Attendance date'),F('inTime','Check-in','time'),F('outTime','Check-out','time')],['Present','Absent','Late','On leave'],'Staff attendance register'),
+S('leave','Attendance & leave',[ref('teacher','Employee','teachers'),select('kind','Leave type',['Annual','Sick','Casual']),date('from','From'),date('to','To'),F('reason','Reason')],['Submitted','Approved','Rejected'],'Leave register',{calc:'leave'}),
+S('appraisals','Performance appraisal',[ref('teacher','Employee','teachers'),F('reviewer','Reviewer'),num('score','Score %',100,.01),date('date','Review date')],['Draft','Reviewed','Finalised']),
+S('payroll','Monthly payroll',[ref('teacher','Employee','teachers'),F('month','Payroll month','month'),term(),money('basic','Basic pay (PKR)'),money('allowance','Allowances (PKR)'),money('tax','Tax / deductions (PKR)')],['Draft','Approved','Paid'],'Salary sheet & bank advice',{calc:'payroll'})
+]};
+const original=root.ORIGINAL;
+for(const [mid,defs] of Object.entries(original.hierarchy)){
+ if(+mid===20||+mid<4||[6,7].includes(+mid))continue;
+ if(!schemas[mid])schemas[mid]=[];
+ defs[0].forEach((d,i)=>{
+  if(!Array.isArray(d)||(+mid===4))return;
+  const fields=d[1].split('|').map((raw,j)=>{
+    const [label,type]=raw.split(':'); const key='v'+j; 
+    if(/student roll number|borrower roll number/i.test(label))return ref(key,label,'students');
+    if(/employee id/i.test(label))return ref(key,label,'teachers');
+    if(/course code/i.test(label))return ref(key,label,'subjects');
+    if(+mid===15&&i===1&&j===1||+mid===15&&i===3&&j===1)return ref(key,label,'m15_0');
+    if(+mid===15&&i===2&&j===0)return ref(key,label,'m15_1');
+    if(+mid===17&&i===0&&j===0)return ref(key,label,'m15_3');
+    if(+mid===16&&i===3&&j===0)return ref(key,label,'m16_0');
+    if(/advisor$|supervisor$|principal investigator|investigator$/i.test(label))return ref(key,label,'teachers');
+    if(type==='int'||type==='pkr'||type==='num')return num(key,label,undefined,type==='int'?1:.01);
+    return F(key,label,type||'text');
+  });
+  schemas[mid].push(S('m'+mid+'_'+i,d[0],[...fields,term()],d[2].split('|'),d[3],{generic:true,module:+mid,index:i}));
+ });
+}
+const defs=Object.fromEntries(Object.values(schemas).flat().map(s=>[s.key,s]));
+const ID={students:'STU',teachers:'EMP',applications:'APP',subjects:'SUB',offerings:'OFF',registrations:'REG',invoices:'INV',payments:'REC',payroll:'PAY'};
+const labels=(s,r)=>s.key==='subjects'?r.code+' · '+r.name:s.key==='offerings'?r.id+' · '+r.term+' · '+r.subject:s.key==='invoices'?r.id+' · '+r.student:r.name?r.id+' · '+r.name:r.id;
+const amount=r=>+r.tuition+ +r.lab+ +r.library+ +r.transport;
+const round=n=>Math.round((n+Number.EPSILON)*100)/100;
+const net=r=>round(+r.basic+ +r.allowance- +r.tax);
+const received=(db,id)=>round(db.payments.filter(r=>r.invoice===id&&r.status==='Received').reduce((s,r)=>s+ +r.amount,0));
+const waived=(db,id)=>round(db.waivers.filter(r=>r.invoice===id&&r.status==='Approved').reduce((s,r)=>s+ +r.amount,0));
+const balance=(db,r)=>round(amount(r)-received(db,r.id)-waived(db,r.id));
+const marks=r=>round(+r.quiz+ +r.assignment+ +r.mid+ +r.final);
+function grade(db,m){return [...db.policies].filter(r=>r.status==='Active').sort((a,b)=>b.minimum-a.minimum).find(r=>m>=r.minimum)||{letter:'F',points:0}}
+function gpa(db,student,t){let rows=db.grades.filter(r=>r.student===student&&r.status==='Published'&&(!t||r.term===t));let sum=0,c=0;for(const r of rows){const o=db.offerings.find(x=>x.id===r.offering),s=db.subjects.find(x=>x.id===o?.subject);if(s){c+=+s.credits;sum+=grade(db,marks(r)).points*+s.credits}}return c?round(sum/c):null}
+function recordTerm(db,key,r){if(r.term)return r.term;if(['payments','waivers'].includes(key))return db.invoices.find(x=>x.id===r.invoice)?.term;if(key==='reconciliation'){const p=db.payments.find(x=>x.id===r.payment);return db.invoices.find(x=>x.id===p?.invoice)?.term}return null}
+function seed(){
+ const db={version:1,audit:[],seq:1000};for(const k of Object.keys(defs))db[k]=[];
+ const add=(k,r,status)=>{const id=r.id||((ID[k]||k.toUpperCase())+'-'+String(db[k].length+1).padStart(3,'0'));db[k].push({...r,id,status:status||defs[k].states[0]});return id;};
+ add('programmes',{name:programs[0],department:departments[0],years:4,credits:130});
+ const subjects=['Programming Fundamentals','Discrete Mathematics','English Composition','Computer Organisation','Calculus & Analytical Geometry'];subjects.forEach((name,i)=>add('subjects',{code:'CS'+(101+i),name,credits:3,clo:'Demonstrate applied understanding of '+name,plo:'Apply computing and analytical skills'}));
+ const faculty=['Dr. Sana Tariq','Dr. Ali Raza','Dr. Hira Javed','Dr. Usman Ahmed','Dr. Mariam Shah','Dr. Ahmed Farooq','Dr. Fatima Noor','Dr. Bilal Hassan','Dr. Ayesha Malik','Dr. Hamza Qureshi'];
+ faculty.forEach((name,i)=>add('teachers',{name,email:'faculty'+(i+1)+'@demo.example',phone:'0300-000'+String(i+1).padStart(4,'0'),department:departments[0],designation:i%3===0?'Associate Professor':'Assistant Professor',qualification:'PhD',joined:'2023-08-01',basic:120000+i*7500}));
+ const first=['Ayesha','Hamza','Zainab','Omar','Sara','Bilal','Fatima','Ahmed','Hania','Usman','Mariam','Ali','Sana','Hassan','Noor','Ibrahim','Mahnoor','Danish','Iqra','Saad','Anaya','Abdullah','Hira','Zain','Laiba'];
+ const last=['Malik','Khan','Ali','Ahmed','Iqbal','Shah','Raza','Hassan','Tariq','Javed','Farooq','Noor','Qureshi'];
+ for(let i=0;i<50;i++){const name=first[i%25]+' '+last[(i+Math.floor(i/25)*3)%13];add('students',{name,email:'student'+(i+1)+'@demo.example',phone:'0310-000'+String(i+1).padStart(4,'0'),program:programs[0],gender:i%2?'Male':'Female',guardian:'Guardian of '+name,admitted:'2026-01-10'});}
+ [[85,'A',4],[80,'A−',3.66],[75,'B+',3.33],[70,'B',3],[65,'B−',2.66],[60,'C',2],[50,'D',1],[0,'F',0]].forEach(([minimum,letter,points])=>add('policies',{minimum,letter,points}));
+ terms.forEach((t,ti)=>{
+ const begin=ti?'2026-08':'2026-02',end=ti?'2026-12':'2026-06';
+ for(const [i,s] of db.subjects.entries()){
+ const o=add('offerings',{subject:s.id,teacher:db.teachers[ti*5+i].id,term:t,room:'C-'+(101+i),day:['Monday','Tuesday','Wednesday','Thursday','Friday'][i],time:'09:00'},'Open');
+ add('outcomes',{offering:o,term:t,attainment:78+i*3,target:80},'Reviewed');
+ const exam=add('exams',{offering:o,term:t,kind:'Final',date:end+'-'+String(14+i).padStart(2,'0'),time:'09:00',venue:'Exam Hall '+(i+1),capacity:60},'Scheduled');
+ add('lectures',{offering:o,term:t,name:'Introduction to '+s.name,url:'https://example.org',notes:'Demo lecture material and learning objectives'},'Published');
+ const a=add('assignments',{offering:o,term:t,name:s.name+' assignment',due:end+'-25',notes:'Submit a short applied exercise.'},'Open');const q=add('quizzes',{offering:o,term:t,name:'How many credit hours is this course?',answer:'3'},'Published');
+ for(const [j,st] of db.students.entries()){
+ add('seating',{exam,student:st.id,term:t,seat:'S-'+String(j+1).padStart(2,'0')},'Confirmed');
+ const total=50+((j*11+i*7+ti*3)%48);add('grades',{student:st.id,offering:o,term:t,quiz:Math.min(10,Math.floor(total/10)),assignment:Math.min(10,Math.floor(total/10)),mid:Math.floor(total*.3),final:total-2*Math.floor(total/10)-Math.floor(total*.3)},ti?'Draft':'Published');
+ add('attendance',{student:st.id,offering:o,term:t,held:20,attended:12+((j+i)%9)},'Recorded');
+ if(j<5){add('submissions',{assignment:a,student:st.id,term:t,answer:'Example submitted exercise',marks:7+j%3},'Graded');add('attempts',{quiz:q,student:st.id,term:t,answer:j%2?'2':'3'},'Reviewed');}
+ }
+ }
+ for(const [j,st] of db.students.entries()){
+ add('registrations',{student:st.id,term:t,section:j<25?'A':'B',registered:begin+'-01'},'Registered');
+ const inv=add('invoices',{student:st.id,term:t,tuition:75000,lab:6000,library:2500,transport:4000,due:begin+'-15'},'Issued');
+ if(j<40)add('payments',{invoice:inv,date:begin+'-10',amount:j<34?87500:40000,method:'Bank transfer',reference:'DEMO-'+ti+'-'+j},'Received');
+ }
+ for(const [j,te] of db.teachers.entries())add('payroll',{teacher:te.id,month:end,term:t,basic:te.basic,allowance:15000,tax:10000},ti?'Draft':'Paid');
+ for(const d of departments)add('budgets',{department:d,term:t,budget:5000000,actual:200000},'Approved');
+ });
+ ['Maria Akram','Hammad Javaid','Areeba Zaidi'].forEach((name,i)=>add('applications',{name,email:'app'+i+'@demo.example',phone:'0320-000000'+i,program:programs[0],term:terms[1],matric:90-i,inter:88-i,test:85-i},['Submitted','Verified','Offered'][i]));
+ for(const [i,t] of db.teachers.entries())add('staffAttendance',{teacher:t.id,date:'2026-12-21',inTime:i%4?'08:50':'09:15',outTime:'16:00'},i%4?'Present':'Late');
+ add('requisitions',{name:'Lecturer',department:departments[0],vacancies:2,track:'Contract'},'Approved');add('candidates',{name:'Dr. Demo Candidate',requisition:db.requisitions[0].id,qualification:'PhD',track:'Contract',end:'2027-12-31'},'Shortlisted');add('leave',{teacher:db.teachers[0].id,kind:'Annual',from:'2026-12-22',to:'2026-12-24',reason:'Personal leave'},'Submitted');add('appraisals',{teacher:db.teachers[0].id,reviewer:'Dean',score:86,date:'2026-12-01'},'Reviewed');
+ for(const s of Object.values(defs).filter(x=>x.generic)){const vs=original.seeds[s.module]?.[s.index]||[];let r={term:terms[1],id:'M'+s.module+'-'+String(s.index+1).padStart(2,'0')+'-DEMO'};s.fields.forEach((f,j)=>{if(f.key==='term')return;r[f.key]=f.type==='ref'?db[f.table][0]?.id:(vs[j]??'Demo record')});add(s.key,r, ({m15_0:'Approved',m15_1:'Published',m15_3:'Issued',m15_4:'Approved',m17_0:'Discrepancy'}[s.key]||s.states[0]));}
+ return db;
+}
+function validate(db,key,r,id){
+ const s=defs[key];for(const f of s.fields){
+ let v=r[f.key];if(f.optional&&!v)continue;if(v===undefined||v===null||String(v).trim()==='')throw Error(f.label+' is required.');
+ if(f.type==='number'&&(!Number.isFinite(+v)||+v<(f.min??0)||(f.max!==undefined&&+v>f.max)||(f.step===1&&!Number.isInteger(+v))))throw Error('Invalid '+f.label);
+ if(f.type==='ref'&&!db[f.table].some(x=>x.id===v))throw Error('Select an existing '+f.label);
+ if(f.type==='select'&&!f.options.includes(v))throw Error('Invalid '+f.label);
+ }
+ if(!s.states.includes(r.status))throw Error('Invalid status');
+ const unique=fields=>{if(db[key].some(x=>x.id!==id&&fields.every(f=>x[f]===r[f])))throw Error('A matching '+s.title.toLowerCase()+' record already exists. Edit the existing record.');};
+ if(['students','teachers','applications'].includes(key))unique(['email']);
+ if(key==='subjects'){unique(['code']);if(!+r.credits)throw Error('Credit hours must be positive')}
+ if(key==='offerings'){unique(['subject','term']); if(db.offerings.some(x=>x.id!==id&&x.term===r.term&&x.day===r.day&&x.time===r.time&&(x.room===r.room||x.teacher===r.teacher)))throw Error('Teacher or room has another class at this time.')}
+ if(['registrations','invoices','transcripts'].includes(key))unique(['student','term']);
+ if(key==='staffAttendance'){unique(['teacher','date']);if(r.outTime<r.inTime)throw Error('Check-out must follow check-in.');}
+ if(key==='seating'){unique(['exam','seat']);unique(['exam','student']);const exam=db.exams.find(x=>x.id===r.exam);if(exam.term!==r.term)throw Error('Select an exam for this semester.');if(db.seating.filter(x=>x.exam===r.exam&&x.id!==id).length>=exam.capacity)throw Error('Exam capacity reached.');if(!db.registrations.some(x=>x.student===r.student&&x.term===r.term&&x.status==='Registered'))throw Error('Student must be registered.');}
+ if(key==='payroll'){unique(['teacher','month']);if(net(r)<0)throw Error('Deductions exceed gross pay');}
+ if(key==='leave'&&r.from>r.to)throw Error('Leave end must follow start.');
+ if(key==='attendance'&&(+r.held<=0||+r.attended>+r.held))throw Error('Attended sessions must not exceed sessions held.');
+ if(key==='grades'||key==='attendance'){unique(['student','offering']);if(!db.registrations.some(x=>x.student===r.student&&x.term===r.term&&x.status==='Registered'))throw Error('Student must be registered in this semester.');}
+ if(r.offering&&db.offerings.find(x=>x.id===r.offering)?.term!==r.term)throw Error('Select an offering for this semester.');
+ if(key==='exams'){unique(['offering','kind']);if(+r.capacity<1)throw Error('Seats must be positive.');if(db.exams.some(x=>x.id!==id&&x.date===r.date&&x.time===r.time&&x.venue===r.venue&&x.status!=='Draft'&&r.status!=='Draft'))throw Error('Exam venue is already booked.');}
+ for(const [k,foreign] of [['submissions','assignment'],['attempts','quiz']])if(key===k){unique([foreign,'student']);const source=db[foreign==='assignment'?'assignments':'quizzes'].find(x=>x.id===r[foreign]);if(source.term!==r.term||!db.registrations.some(x=>x.student===r.student&&x.term===r.term&&x.status==='Registered'))throw Error('Student and activity must belong to the selected semester.');}
+ if(key==='invoices'){if(amount(r)<received(db,id)+waived(db,id))throw Error('Challan total cannot be less than receipts and approved waivers.');if(r.status==='Cancelled'&&(received(db,id)>0||waived(db,id)>0))throw Error('Void receipts and reject waivers before cancelling.');}
+ if(['payments','waivers'].includes(key)){const inv=db.invoices.find(x=>x.id===r.invoice);if(inv.status!=='Issued')throw Error('Challan is not active.');if(+r.amount<=0)throw Error('Amount must be positive.');const existing=db[key].find(x=>x.id===id);const old=existing&&existing.invoice===r.invoice&&existing.status===(key==='payments'?'Received':'Approved')?+existing.amount:0;if(r.status===(key==='payments'?'Received':'Approved')&&+r.amount>balance(db,inv)+old)throw Error('Amount exceeds outstanding balance.');if(key==='payments')unique(['reference']);}
+ if(key==='journals'&&(r.debit===r.credit||+r.amount<=0))throw Error('Use distinct accounts and a positive amount.');
+ if(key==='reconciliation'){unique(['payment']);const p=db.payments.find(x=>x.id===r.payment);if(r.status==='Matched'&&(p.status!=='Received'||+r.amount!==+p.amount))throw Error('Matched bank amount must equal a received payment.');}
+ if(key==='policies')unique(['minimum']);
+ if(key==='transcripts'&&r.status==='Issued'&&gpa(db,r.student,r.term)===null)throw Error('Publish results before issuing a transcript.');
+ if(key==='m15_3'&&['Issued','Fulfilled'].includes(r.status)&&db.m15_0.find(x=>x.id===r.v1)?.status!=='Approved')throw Error('Approve the purchase requisition before issuing the purchase order.');
+ if(key==='m17_0'){unique(['v0']);const po=db.m15_3.find(x=>x.id===r.v0);if(!po||!['Issued','Fulfilled'].includes(po.status)||+po.v4!==+r.v2)throw Error('Use an issued purchase order and match its ordered quantity.');if(r.status==='Received'&&+r.v2!==+r.v3)throw Error('Use Discrepancy when quantities differ.');}
+ if(key==='m10_0'&&r.v2>=r.v3)throw Error('Booking end must follow start.');
+ if(key==='m14_2'&&+r.v3>+r.v2)throw Error('Waste cannot exceed production.');
+ if(key==='m16_3'&&(+r.v3<1||+r.v2>+r.v1))throw Error('Invalid useful life or residual value.');
+ if(key==='m19_3'&&+r.v2>+r.v1)throw Error('Correct results cannot exceed evaluated cases.');
+}
+function audit(db,key,id,action,actor){db.audit.unshift({date:new Date().toISOString(),table:defs[key]?.title||key,id,action,actor});}
+function save(db,key,r,id,actor='Administrator'){validate(db,key,r,id);const updating=Boolean(id);if(id){const i=db[key].findIndex(x=>x.id===id);if(i<0)throw Error('Record not found');db[key][i]={...r,id};}else{id=(ID[key]||key.toUpperCase())+'-'+(++db.seq);db[key].push({...r,id});}audit(db,key,id,updating?'Updated':'Created',actor);return id;}
+function admit(db,app,actor){if(app.status!=='Offered')throw Error('Offer admission first.');if(db.students.some(x=>x.email===app.email))throw Error('Applicant already exists in the student directory.');const student=save(db,'students',{name:app.name,email:app.email,phone:app.phone,program:app.program,gender:'Other',guardian:'To be updated',admitted:'2026-12-21',status:'Active'},null,actor);save(db,'registrations',{student,term:app.term,section:'A',registered:'2026-12-21',status:'Pending'},null,actor);app.status='Admitted';audit(db,'applications',app.id,'Admitted as '+student,actor);return student;}
+function remove(db,key,id,actor){for(const s of Object.values(defs))if(s.fields.some(f=>f.type==='ref'&&f.table===key&&db[s.key].some(x=>x[f.key]===id)))throw Error('Record is linked to other records. Remove dependent records first.');db[key]=db[key].filter(r=>r.id!==id);audit(db,key,id,'Deleted',actor);}
+function ledger(db,t){const rows=[];for(const r of db.payments.filter(x=>x.status==='Received'&&(!t||recordTerm(db,'payments',x)===t)))rows.push([r.id,r.date,'Student fee receipt','Bank','Tuition income',+r.amount]);for(const r of db.payroll.filter(x=>x.status==='Paid'&&(!t||x.term===t)))rows.push([r.id,r.month,'Net payroll payment','Salary expense','Bank',net(r)]);for(const r of db.journals.filter(x=>x.status==='Posted'&&(!t||x.term===t)))rows.push([r.id,r.date,r.name,r.debit,r.credit,+r.amount]);return rows;}
+function metrics(db,t){const inv=db.invoices.filter(r=>r.term===t&&r.status==='Issued'),p=db.payroll.filter(r=>r.term===t&&r.status==='Paid'),at=db.attendance.filter(r=>r.term===t),gr=db.grades.filter(r=>r.term===t&&r.status==='Published');return {students:db.students.filter(r=>r.status==='Active').length,teachers:db.teachers.filter(r=>r.status==='Active').length,registered:db.registrations.filter(r=>r.term===t&&r.status==='Registered').length,subjects:db.offerings.filter(r=>r.term===t).length,billed:round(inv.reduce((s,r)=>s+amount(r),0)),collected:round(inv.reduce((s,r)=>s+received(db,r.id),0)),outstanding:round(inv.reduce((s,r)=>s+balance(db,r),0)),waivers:round(inv.reduce((s,r)=>s+waived(db,r.id),0)),payroll:round(p.reduce((s,r)=>s+net(r),0)),attendance:at.length?round(100*at.reduce((s,r)=>s+ +r.attended,0)/at.reduce((s,r)=>s+ +r.held,0)):0,published:gr.length,pass:gr.length?round(100*gr.filter(r=>marks(r)>=50).length/gr.length):0};}
+const model={terms,programs,schemas,defs,seed,labels,amount,net,received,waived,balance,marks,grade,gpa,recordTerm,validate,save,admit,remove,ledger,metrics,round,audit};
+root.UMS=model;if(typeof module!=='undefined')module.exports=model;
+})(typeof window!=='undefined'?window:globalThis);
+
+const M=window.UMS,D=M.defs
+const portals={
+chairman:['Chairman','University-wide performance and financial oversight','performance ledger audit'],
+student:['Student','My studies, results and services','students registrations offerings attendance meetings lectures assignments submissions quizzes attempts discussions exams seating grades transcripts invoices payments waivers requests cases m5_2 m5_3 m10_1 m10_2 m10_3 m13_0 m13_1 m13_2 m13_3 m8_2'],
+teacher:['Teacher','My teaching and assessments','attendance meetings offerings roster actions lectures assignments submissions quizzes attempts discussions grades exams leave'],
+hod:['Head of Department','Teaching allocation and review','proposals actions offerings roster attendance meetings grades outcomes subjects programmes m5_*'],
+dean:['Dean','Faculty performance and curriculum decisions','proposals actions performance attendance offerings outcomes programmes subjects m12_*'],
+exams:['Examinations','Date sheets, results and unfair means','exams seating grades transcripts policies cases requests students'],
+affairs:['Student Affairs','Student services and conduct hearings','requests cases students m5_* m10_1 m10_2'],
+registrar:['Registrar','Admissions, enrolment and clearance','applications students registrations clearance requests m8_* m18_*'],
+curriculum:['Curriculum Office','Programme design and implementation','proposals programmes subjects offerings outcomes policies m12_*'],
+finance:['Finance','Accounts, collections and report distribution','invoices payments waivers journals ledger budgets reconciliation payroll shares'],
+hr:['Human Resources','Recruitment, employment and payroll','staffReviews teachers requisitions candidates staffAttendance leave appraisals payroll'],
+admin:['Administration','User access, student affairs and oversight','users cases requests audit'],
+vc:['Vice Chancellor','Institutional performance and approvals','performance proposals m8_1 m12_*'],
+library:['Library','Catalogue, lending and reservations','m13_*'],
+campus:['Campus Services','Facilities, transport and dining','m10_* m14_*'],
+supply:['Procurement & Stores','Purchasing, assets and deliveries','m15_* m16_* m17_*'],
+research:['Research & Quality','Grants, assessment and policy review','m11_* m12_* m19_*']
+}
+function schema(key,title,fields,states){D[key]={key,title,report:title,fields:fields.split('|').map(x=>{const [key,label,t='text']=x.split(':');return {key,label,...(t.startsWith('@')?{type:'ref',table:t.slice(1)}:t.includes('/')?{type:'select',options:t.split('/')}:{type:t})}}),states:states.split('|')}}
+schema('meetings','Daily attendance','offering:Class:@offerings|student:Student:@students|date:Class date:date','Present|Absent|Late|Excused')
+D.m5_3.fields[2]={key:'v2',label:'Requested change',type:'select',options:['Add','Drop']}
+schema('requests','Student service requests','student:Student:@students|kind:Service:Recheck/Certificate/Grievance/Counselling/Profile correction|detail:Request:textarea|reply:Office reply:textarea','Submitted|In review|Resolved|Declined')
+schema('cases','Student affairs · conduct cases','student:Student:@students|kind:Category:Exam misconduct/Plagiarism/Campus conduct|date:Incident date:date|detail:Allegation:textarea|evidence:Internal evidence:textarea|hearing:Hearing date:date|response:Student statement:textarea|decision:Committee findings:textarea|appeal:Appeal grounds:textarea|resolution:Appeal decision:textarea','Reported|Notice issued|Hearing|Decided|Appealed|Closed')
+schema('proposals','Curriculum proposals','code:Subject code|name:Proposed subject|credits:Credits:number|clo:Course learning outcome|plo:Programme outcome|reason:Academic rationale:textarea','Draft|Submitted|Department endorsed|Dean approved|Implemented|Returned')
+schema('actions','Academic action plans','name:Action title|teacher:Assigned teacher:@teachers|due:Due date:date|notes:Required action:textarea|response:Teacher update:textarea','Assigned|In progress|Submitted|Closed')
+D.actions.fields.at(-1).optional=true
+D.proposals.fields.push({key:'programme',label:'Programme',type:'ref',table:'programmes',optional:true},{key:'semesterNo',label:'Programme semester',type:'number',min:1,max:16,step:1,optional:true},{key:'syllabus',label:'Syllabus and assessment plan',type:'textarea',optional:true},{key:'review',label:'Dean feedback',type:'textarea',optional:true})
+schema('shares','Report distribution','recipient:Recipient portal:text|kind:Report:Collections/Expenditure/Financial summary|note:Cover note','Shared|Revoked')
+D.shares.fields[0]={key:'recipient',label:'Recipient office',type:'select',options:Object.keys(portals).filter(x=>!['student','teacher','finance'].includes(x))}
+D.grades.states=['Draft','Submitted','Verified','Published','Returned']
+D.submissions.fields.push({key:'feedback',label:'Feedback',type:'textarea'})
+D.applications.fields.push({key:'gender',label:'Gender',type:'select',options:['Female','Male','Other']},{key:'guardian',label:'Guardian',type:'text'})
+for(let k of ['applications','submissions'])D[k].fields.slice(k==='applications'?-2:-1).forEach(f=>f.optional=true)
+for(let [k,keys] of Object.entries({requests:['reply'],cases:['hearing','response','decision','appeal','resolution']}))D[k].fields.forEach(f=>f.optional=keys.includes(f.key))
+const leadRoles=['chairman','admin','vc']
+const offices={
+ 'School of Computing':['grades','Published','Grades published','offerings'],
+ 'Registrar Office':['applications','Admitted','Applicants admitted','registrations'],
+ 'Finance Office':['invoices','Settled','Challans settled','ledger'],
+ 'Human Resources':['payroll','Paid','Salaries paid','teachers'],
+ 'Campus Operations':['m10_0','Confirmed','Bookings confirmed','m10_3'],
+ 'Examinations':['exams','Completed','Exams completed','seating'],
+ 'Student Affairs':['requests','Resolved','Requests resolved','cases'],
+ 'Curriculum Office':['proposals','Implemented','Proposals implemented','subjects'],
+ 'Library':['m13_1','Returned','Loans returned','m13_0'],
+ 'Procurement & Stores':['m15_3','Fulfilled','Orders fulfilled','m16_1'],
+ 'Research & Quality':['m11_0','Awarded','Grants awarded','m12_0'],
+ 'Administration':['cases','Closed','Cases closed','audit'],
+ 'Alumni Office':['m18_0','Verified','Graduates verified','m18_1']
+}
+schema('staffReviews','Office staff reviews','name:Staff name|department:Department|position:Position|target:Work target:number|done:Completed units:number|unit:Work measure|score:Appraisal out of 100:number|term:Semester','Draft|Reviewed')
+D.staffReviews.fields[1]={key:'department',label:'Department',type:'select',options:Object.keys(offices)}
+D.staffReviews.fields.at(-1).type='select';D.staffReviews.fields.at(-1).options=M.terms
+D.staffReviews.fields[6].max=100
+function upgrade(d){
+ d.actions??=[]
+ if(!d.criteria){
+ d.criteria={}
+ for(const a of d.assignments.filter(x=>/^ASSIGNMENTS-0\d\d$/.test(x.id)&&x.notes==='Submit a short applied exercise.')){
+ for(let i=6;i<=45;i++){
+ const student='STU-'+String(i).padStart(3,'0')
+ if(!d.students.some(y=>y.id===student)||d.submissions.some(y=>y.assignment===a.id&&y.student===student))continue
+ d.submissions.push({id:'DEMO-'+a.id+'-'+i,assignment:a.id,student,term:a.term,answer:'Fictional class exercise',marks:3+(i+Number(a.id.slice(-2)))%8,status:'Graded'})
+ }
+ }
+ }
+ if(!d.staffReviews?.length)d.staffReviews=M.terms.flatMap((term,j)=>Object.keys(offices).slice(1).map((department,i)=>({
+ id:'OPS-'+j+'-'+(i+1),name:['Isha Shah','Daniyal Mir','Hina Ali','Junaid Zafar','Nadia Khan','Adeel Iqbal','Nimra Aziz','Jawad Raza','Mehwish Ahmed','Faraz Malik','Zoya Hassan','Amir Aslam'][i],department,term,position:'Officer',unit:['Applications checked','Receipts reconciled','Staff files reviewed','Bookings processed','Results checked','Requests processed','Courses reviewed','Loans processed','Orders reviewed','Proposals checked','Files processed','Records checked'][i],target:40,done:26+(i*3+j*4)%15,score:72+(i*5+j*3)%24,status:'Reviewed'
+ })))
+ return d
+}
+function leadership(d,u,t,views,stats){
+ const rows=k=>d[k].filter(x=>!termOf(d,k,x)||termOf(d,k,x)===t)
+ const sum=(a,f)=>M.round(a.reduce((n,x)=>n+Number(f(x)||0),0))
+ const pct=(a,b)=>b?M.round(100*a/b)+'%':'—'
+ const att=a=>pct(sum(a,x=>x.attended),sum(a,x=>x.held))
+ const newViews={}
+ function report(k,title,arr){newViews[k]={title,rows:arr.map((data,i)=>({id:'detail-'+i,data}))}}
+ const m=M.metrics(d,t),a=rows('applications'),g=rows('grades'),attend=rows('attendance'),o=rows('offerings'),l=M.ledger(d,t)
+ const budget=rows('budgets').filter(x=>x.status!=='Draft')
+ const deps=Object.entries(offices).map(([Department,[key,goal,Measure,link]])=>{
+ const list=rows(key).filter(x=>key!=='invoices'||x.status!=='Cancelled')
+ const Done=list.filter(x=>key==='invoices'?M.balance(d,x)===0:x.status===goal).length
+ const b=budget.filter(x=>x.department===Department)
+ const pay=sum(rows('payroll').filter(x=>x.status==='Paid'&&d.teachers.find(y=>y.id===x.teacher)?.department===Department),M.net)
+ return {Department,Measure,Done,Total:list.length,Rate:pct(Done,list.length),'Budget PKR':b.length?sum(b,x=>x.budget):'—','Operating costs PKR':b.length?sum(b,x=>x.actual):'—','Paid payroll PKR':pay,'Budget left PKR':b.length?M.round(sum(b,x=>x.budget-x.actual)-pay):'—'}
+ })
+ report('departments','Department performance',deps)
+ report('staff','Individual staff performance',d.teachers.map(x=>{
+ const courses=o.filter(y=>y.teacher===x.id),has=y=>courses.some(z=>z.id===y.offering),gs=g.filter(has),as=attend.filter(has)
+ const reviews=d.appraisals.filter(y=>y.teacher===x.id&&y.status!=='Draft'&&(!y.date||y.date.slice(0,7)<=(t.startsWith('Fall')?'2026-12':'2026-06'))).sort((a,b)=>b.date.localeCompare(a.date))
+ return {Name:x.name,Department:x.department,Position:x.designation,Measure:'Grades published',Completed:gs.filter(y=>y.status==='Published').length,Total:gs.length,Rate:pct(gs.filter(y=>y.status==='Published').length,gs.length),'Appraisal / 100':reviews[0]?.score??'—',Classes:courses.length,'Class attendance':att(as),'Staff ID':x.id}
+ }).concat(rows('staffReviews').filter(x=>x.status==='Reviewed').map(x=>({Name:x.name,Department:x.department,Position:x.position,Measure:x.unit,Completed:x.done,Total:x.target,Rate:pct(x.done,x.target),'Appraisal / 100':x.score,Classes:'—','Class attendance':'—','Staff ID':x.id}))))
+ report('progress','Student progress',d.students.map(x=>{
+ const own=y=>y.student===x.id,reg=rows('registrations').find(own),inv=rows('invoices').filter(y=>own(y)&&y.status==='Issued')
+ return {Student:x.name,ID:x.id,Programme:x.program,Registration:reg?.status||'Unregistered',Section:reg?.section||'—',Attendance:att(attend.filter(own)),GPA:M.gpa(d,x.id,t)??'Pending','Published grades':g.filter(y=>own(y)&&y.status==='Published').length,'Due PKR':sum(inv,y=>M.balance(d,y)),'Open cases':rows('cases').filter(y=>own(y)&&y.status!=='Closed').length}
+ }))
+ report('pipeline','Admissions by programme',[...new Set([...d.programmes.map(x=>x.name),...a.map(x=>x.program)])].map(Programme=>{
+ const list=a.filter(x=>x.program===Programme)
+ return {Programme,Applications:list.length,...Object.fromEntries(D.applications.states.map(st=>[st,list.filter(x=>x.status===st).length])),Conversion:pct(list.filter(x=>x.status==='Admitted').length,list.length)}
+ }))
+ const out=sum(l.filter(x=>x[4]==='Bank'),x=>x[5]),income=sum(l.filter(x=>x[3]==='Bank'),x=>x[5])
+ report('money','Financial overview',Object.entries({'Fee challans issued':m.billed,'Fees received':m.collected,'Approved waivers':m.waivers,'Fees outstanding':m.outstanding,'Net payroll paid':m.payroll,'Posted bank inflows':income,'Posted bank outflows including payroll':out,'Net bank movement':M.round(income-out),'Approved budgets':sum(budget,x=>x.budget),'Operating costs recorded against budgets':sum(budget,x=>x.actual)}).map(([Measure,PKR])=>({Measure,PKR})))
+ report('compare','Semester comparison',M.terms.map(Semester=>{const z=M.metrics(d,Semester);return {Semester,Registered:z.registered,Attendance:z.attendance+'%',Published:z.published,'Pass rate':z.published?z.pass+'%':'—','Collected PKR':z.collected,'Due PKR':z.outstanding,'Payroll PKR':z.payroll}}))
+ for(const k of ['performance','ledger','audit'])if(!views[k])views[k]=snapshot(d,{role:{performance:'dean',ledger:'finance',audit:'admin'}[k],username:'overview',internal:true},t).views[k]
+ for(const [k,s] of Object.entries(D)){
+ if(views[k]||k.startsWith('m9_'))continue
+ views[k]={title:s.title,states:s.states,rows:rows(k).map(x=>{
+ const data={ID:x.id}
+ for(const f of s.fields)if(!(k==='quizzes'&&f.key==='answer'))data[f.label]=f.table?label(d,f.table,x[f.key]):x[f.key]??''
+ Object.assign(data,extra(d,k,x),{Status:x.status})
+ return {id:x.id,data,values:k==='transcripts'||k==='grades'?{student:x.student}:{}}
+ })}
+ }
+ const summary={'Registered students':m.registered,'Applications':a.length,'Active faculty':m.teachers,'Average attendance':m.attendance+'%','Collected · PKR':m.collected,'Outstanding · PKR':m.outstanding,'Payroll paid · PKR':m.payroll,'Bank outflows · PKR':out}
+ return {stats:summary,views:{...newViews,...views},lead:true}
+}
+
+const rawKeys=r=>portals[r][2].split(' ').flatMap(k=>k.endsWith('*')?Object.keys(D).filter(x=>x.startsWith(k.slice(0,-1))):[k])
+function initial(){
+ let d=M.seed();Object.keys(D).forEach(k=>d[k]??=[])
+ d.m5_3[0].v2='Drop'
+ d.exclusions=[]
+ d.rev=1;d.events=[]
+ d.assignments.forEach(x=>{if(x.term==='Fall 2026')x.due='2027-01-15'})
+ d.cases.push({id:'CASE-001',student:'STU-001',kind:'Exam misconduct',date:'2026-12-15',detail:'Unauthorised notes reported during the examination. Review pending.',evidence:'Invigilator statement EX-14',status:'Reported'})
+ d.requests.push({id:'REQ-001',student:'STU-001',kind:'Certificate',detail:'Enrolment certificate for current semester',status:'Submitted'})
+ d.proposals.push({id:'CUR-001',code:'CS201',name:'Data Structures',credits:3,clo:'Implement a search tree',plo:'Analyse computational efficiency',reason:'Follow-on to programming fundamentals',status:'Submitted'})
+ return upgrade(d)
+}
+const denied=(ok,msg='Access denied')=>{if(!ok)throw Error(msg)}
+const termOf=(d,k,x)=>M.recordTerm(d,k,x)
+function enrolled(d,p,o,t){
+ return d.registrations.some(x=>x.student===p&&x.term===t&&x.status==='Registered')&&!d.exclusions.some(x=>x.student===p&&x.offering===o)
+}
+function permitted(d,u,k,x,t){
+ const r=u.role,p=u.person
+ if(!rawKeys(r).includes(k))return false
+ if(termOf(d,k,x)&&termOf(d,k,x)!==t)return false
+ const course=x.offering||d.assignments.find(y=>y.id===x.assignment)?.offering||d.quizzes.find(y=>y.id===x.quiz)?.offering
+ if(r==='teacher'){
+ if(k==='grades'&&x.status!=='Published'&&!enrolled(d,x.student,x.offering,t))return false
+ if(k==='leave'||k==='actions')return x.teacher===p
+ 
+ return d.offerings.some(o=>o.teacher===p&&o.term===t&&o.id===(k==='offerings'?x.id:course))
+ }
+ if(r==='student'){
+ if(k==='students')return x.id===p
+ if(['offerings','lectures','assignments','quizzes','discussions','exams','seating'].includes(k)&&!enrolled(d,p,k==='offerings'?x.id:course||d.exams.find(z=>z.id===x.exam)?.offering,t))return false
+ if(k==='cases'&&x.status==='Reported'||k==='grades'&&x.status!=='Published'||k==='exams'&&x.status==='Draft'||['lectures','quizzes','m8_2'].includes(k)&&x.status!=='Published'||k==='assignments'&&x.status==='Draft')return false
+ if(x.student)return x.student===p
+ if(x.invoice)return d.invoices.some(y=>y.id===x.invoice&&y.student===p)
+ const f=D[k].fields.find(f=>f.table==='students')
+ if(f)return x[f.key]===p
+ if(['offerings','lectures','assignments','quizzes','discussions','exams'].includes(k))return d.registrations.some(y=>y.term===t&&y.student===p&&y.status==='Registered')&&(k!=='offerings'||x.status==='Open')
+ return true
+ }
+ if(k==='cases'&&r==='exams')return x.kind==='Exam misconduct'
+ if(k==='requests'&&['registrar','exams','affairs'].includes(r))return r===({Recheck:'exams',Certificate:'registrar','Profile correction':'registrar'}[x.kind]||'affairs')
+ if(k==='grades'&&x.status!=='Published'&&!enrolled(d,x.student,x.offering,t))return false
+ if(k==='grades'&&r==='exams')return ['Verified','Published'].includes(x.status)
+ if(k==='payroll'&&r==='finance')return ['Approved','Paid'].includes(x.status)
+ if(k==='proposals')return r==='hod'||x.status!=='Draft'
+ return true
+}
+const writable={
+ student:'submissions attempts discussions requests transcripts cases m5_3 m10_1 m10_2 m13_2',
+ teacher:'attendance meetings lectures assignments submissions quizzes discussions grades actions leave',
+ hod:'programmes offerings outcomes grades proposals m5_*', dean:'proposals actions outcomes m12_*',exams:'exams seating grades transcripts cases requests',affairs:'cases requests m5_* m10_1 m10_2',
+ registrar:'applications students registrations clearance requests m8_* m18_*',curriculum:'proposals offerings outcomes policies m12_*',finance:'invoices payments waivers journals budgets reconciliation payroll shares',hr:'staffReviews teachers requisitions candidates staffAttendance leave appraisals payroll',admin:'cases requests',vc:'m8_1'}
+function rights(u,k,x){
+ const r=u.role,s=D[k],st=x?.status
+ const enabled=(writable[r]||portals[r][2]).split(' ').some(a=>a===k||a.endsWith('*')&&k.startsWith(a.slice(0,-1)))
+ if(!enabled)return null
+ let keys=s.fields.map(f=>f.key),states=s.states
+ if(k==='m5_3'&&r!=='student'){if(st!=='Submitted')return null;keys=[];states=['Approved','Rejected']}
+ if(k==='grades'){
+ if(r==='teacher'){if(x&&!['Draft','Returned'].includes(st))return null;states=['Draft','Submitted']}
+ else {if(!x||st!==(r==='hod'?'Submitted':'Verified'))return null;keys=[];states=[r==='hod'?'Verified':'Published','Returned']}
+ }
+ if(k==='actions'){
+ if(st==='Closed')return null
+ if(r==='teacher'){if(!x||st==='Submitted')return null;keys=['response'];states=['In progress','Submitted']}
+ else if(r==='dean'){keys=keys.filter(k=>k!=='response');states=st==='Submitted'?['Closed','Assigned']:['Assigned']}
+ else return null
+ }
+ if(k==='proposals'){
+ if(r==='hod'){if(x&&!['Draft','Returned'].includes(st))return null;keys=keys.filter(k=>k!=='review');states=['Draft','Submitted']}
+ else if(r==='dean'&&['Submitted','Department endorsed'].includes(st)){keys=['review'];states=['Dean approved','Returned']}
+ else if(r==='curriculum'&&st==='Dean approved'){keys=[];states=['Implemented']}
+ else return null
+ }
+ if(k==='cases'){
+ if(!x){if(r==='student')return null;keys=['student','kind','date','detail','evidence'];states=['Reported']}
+ else if(r==='student'){if(st==='Decided'){keys=['appeal'];states=['Appealed']}else if(['Notice issued','Hearing'].includes(st)){keys=['response'];states=[st]}else return null}
+ else{if(st==='Closed')return null;[keys,states]=({Reported:[['hearing'],['Notice issued']],'Notice issued':[[],['Hearing']],Hearing:[['decision'],['Decided']],Decided:[[],['Closed']],Appealed:[['resolution'],['Closed']]})[st]}
+ }
+ if(k==='requests'){if(r==='student'){if(x)return null;keys=['kind','detail'];states=['Submitted']}else {if(!x||['Resolved','Declined'].includes(st))return null;keys=['reply'];states=['In review','Resolved','Declined']}}
+ if(r==='student'&&!['requests','cases'].includes(k)){if(x)return null;keys=keys.filter(a=>!['student','marks','feedback','term'].includes(a)&&s.fields.find(f=>f.key===a).table!=='students');states=[states[0]]}
+ if(k==='submissions'&&r==='teacher'){if(!x)return null;keys=['marks','feedback'];states=['Graded']}
+ if(k==='payroll'){if(r==='finance'){if(st!=='Approved')return null;keys=[];states=['Paid']}else{if(st==='Paid'||st==='Approved')return null;states=x?['Draft','Approved']:['Draft']}}
+ if(k==='shares'){if(x&&st!=='Shared')return null;if(x)keys=[];states=[x?'Revoked':'Shared']}
+ if(k==='applications'){if(st==='Admitted')return null;states=({Submitted:['Submitted','Verified','Rejected'],Verified:['Verified','Offered','Rejected'],Offered:['Offered','Admitted','Rejected'],Rejected:['Rejected']})[st]||['Submitted']}
+ if(k==='leave'&&r==='teacher'){if(x)return null;keys=keys.filter(a=>a!=='teacher');states=['Submitted']}
+ if(['payments','invoices','journals','waivers'].includes(k)&&x){if(['Voided','Cancelled','Reversed','Rejected'].includes(st))return null;if(k!=='journals'||st==='Posted')keys=[];states=states.filter(a=>a!==st&&a!==s.states[0]);if(!states.length)return null}
+ return {keys,states}
+}
+function visibleFields(u,k){return D[k].fields.filter(f=>!(u.role==='student'&&(k==='cases'&&f.key==='evidence'||k==='quizzes'&&f.key==='answer')||k==='students'&&['exams','affairs'].includes(u.role)&&!['name','program'].includes(f.key)))}
+function label(d,k,id){const x=d[k]?.find(a=>a.id===id);if(!x)return id
+ if(k==='offerings')return label(d,'subjects',x.subject)+' · '+x.term
+ if(k==='invoices')return id+' · '+label(d,'students',x.student)
+ if(k==='exams')return x.kind+' · '+label(d,'offerings',x.offering)
+ return id+' · '+(x.name||x.code||x.v0||x.reference||x.kind||x.letter||'')}
+function options(d,u,k,f,t){
+ let rows=d[f.table].filter(x=>!termOf(d,f.table,x)||termOf(d,f.table,x)===t)
+ if(['teacher','student'].includes(u.role)&&['offerings','quizzes','assignments'].includes(f.table))rows=rows.filter(x=>permitted(d,u,f.table,x,t))
+ if(f.table==='students'&&u.role==='teacher')rows=rows.filter(x=>d.registrations.some(y=>y.term===t&&y.student===x.id&&y.status==='Registered')&&d.offerings.some(y=>y.teacher===u.person&&y.term===t))
+ if(f.table==='students'&&u.role==='student')rows=rows.filter(x=>x.id===u.person)
+ return rows.map(x=>[x.id,label(d,f.table,x.id)])
+}
+function extra(d,k,x){
+ switch(k){
+ case 'applications':return {'Merit %':M.round(.1*x.matric+.4*x.inter+.5*x.test)}
+ case 'attendance':return {'Attendance %':M.round(x.attended*100/x.held)}
+ case 'grades':return {Total:M.marks(x),Grade:M.grade(d,M.marks(x)).letter}
+ case 'invoices':return {'Billed PKR':M.amount(x),'Paid PKR':M.received(d,x.id),'Waived PKR':M.waived(d,x.id),'Due PKR':x.status==='Cancelled'?0:M.balance(d,x)}
+ case 'payroll':return {'Net PKR':M.net(x)}
+ case 'attempts':return {Result:d.quizzes.find(q=>q.id===x.quiz)?.answer.trim().toLowerCase()===x.answer.trim().toLowerCase()?'Correct':'Incorrect'}
+ case 'transcripts':return {GPA:M.gpa(d,x.student,x.term),CGPA:M.gpa(d,x.student)}
+ case 'budgets':{const paid=d.payroll.filter(p=>p.term===x.term&&p.status==='Paid'&&d.teachers.find(z=>z.id===p.teacher)?.department===x.department).reduce((a,p)=>a+M.net(p),0);return {'Payroll PKR':paid,'Remaining PKR':x.budget-x.actual-paid}}
+ case 'shares':return {Snapshot:x.snapshot}
+ case 'm14_1':return {'Total PKR':x.v1*x.v2}
+ case 'm17_0':return {Variance:x.v3-x.v2}
+ case 'm16_1':return {Stock:x.v2<=x.v3?'Reorder':'Sufficient'}
+ default:return {}
+ }}
+function report(d,t,kind){
+ const m=M.metrics(d,t),expenses=M.ledger(d,t).filter(a=>a[4]==='Bank').reduce((s,a)=>s+a[5],0)
+ return [kind!=='Expenditure'?'Collected PKR '+m.collected+' · Outstanding PKR '+m.outstanding:'',kind!=='Collections'?'Posted bank outflows PKR '+expenses:''].filter(Boolean).join(' · ')
+}
+function eligibility(d,u,t,views){
+ if(!['student','teacher','hod','dean','exams','registrar','affairs','admin','vc','chairman'].includes(u.role))return
+ const courses=d.offerings.filter(x=>x.term===t&&x.status!=='Planned'&&(u.role!=='teacher'||x.teacher===u.person)&&(u.role!=='student'||enrolled(d,u.person,x.id,t)))
+ const rows=[],rules=[]
+ for(const c of courses){
+ const rule=d.criteria[c.id]||{attendance:80,assignment:50,author:'Demo default'}
+ const name=label(d,'subjects',c.subject)
+ rules.push({id:c.id,name,...rule})
+ const assignments=new Set(d.assignments.filter(x=>x.offering===c.id&&x.status!=='Draft').map(x=>x.id))
+ const scores=d.submissions.filter(x=>assignments.has(x.assignment)&&x.status==='Graded')
+ for(const reg of d.registrations.filter(x=>x.term===t&&x.status==='Registered'&&enrolled(d,x.student,c.id,t)&&(u.role!=='student'||x.student===u.person))){
+ const st=reg.student,record=d.attendance.find(x=>x.student===st&&x.offering===c.id)
+ const marks=scores.filter(x=>x.student===st)
+ const a=record?.held?100*record.attended/record.held:null
+ const b=marks.length?marks.reduce((sum,z)=>sum+Math.round(z.marks*100),0)/(10*marks.length):null
+ const missing=[],failed=[]
+ if(a===null)missing.push('Attendance missing');else if(a<rule.attendance)failed.push('Attendance below minimum')
+ if(b===null)missing.push('No graded assignments');else if(b<rule.assignment)failed.push('Assignment average below minimum')
+ const Status=failed.length?'Not eligible':missing.length?'Pending':'Eligible'
+ rows.push({id:c.id+'-'+st,course:c.id,data:{Student:label(d,'students',st),Subject:name,Section:reg.section,Status,Attendance:a===null?'—':M.round(a)+'%', 'Assignment average':b===null?'—':M.round(b)+'%','Required attendance':rule.attendance+'%','Required assignments':rule.assignment+'%',Reason:[...failed,...missing].join(' · ')||'Both criteria met','Sessions attended':record?record.attended+' / '+record.held:'—','Graded assignments':marks.length}})
+ }
+ }
+ views.eligibility={title:'Student eligibility',states:['Eligible','Not eligible','Pending'],rows,rules,manage:['teacher','hod'].includes(u.role)}
+}
+
+function snapshot(d,u,t){
+ const r=u.role,p=u.person,views={}
+ eligibility(d,u,t,views)
+ const plain=(k,title,rows)=>views[k]={title,rows:rows.map(data=>({data}))}
+ for(const k of rawKeys(r)){
+ if(k==='users')continue
+ if(k==='audit'){plain(k,'Activity log',d.events);continue}
+ if(k==='ledger'){plain(k,'Posted ledger',M.ledger(d,t).map(([ID,Date,Entry,Debit,Credit,PKR])=>({ID,Date,Entry,Debit,Credit,PKR})));continue}
+ if(k==='performance'){plain(k,'Academic performance by subject',d.offerings.filter(x=>x.term===t).map(o=>{
+ const a=d.attendance.filter(x=>x.offering===o.id),g=d.grades.filter(x=>x.offering===o.id&&x.status==='Published')
+ return {Subject:label(d,'subjects',o.subject),Faculty:label(d,'teachers',o.teacher),'Attendance %':a.length?M.round(100*a.reduce((s,x)=>s+x.attended,0)/a.reduce((s,x)=>s+x.held,0)):'—',Published:g.length,'Pass %':g.length?M.round(100*g.filter(x=>M.marks(x)>=50).length/g.length):'—'}
+ }));continue}
+ if(k==='roster'){plain(k,'Class rosters',d.offerings.filter(o=>o.term===t&&(r==='hod'||o.teacher===p)).flatMap(o=>d.registrations.filter(x=>x.term===t&&enrolled(d,x.student,o.id,t)).map(x=>({Student:label(d,'students',x.student),Section:x.section,Class:label(d,'offerings',o.id)}))));continue}
+ const s=D[k],fields=visibleFields(u,k),rows=d[k].filter(x=>permitted(d,u,k,x,t)).map(x=>{
+ const data={ID:x.id},values={}
+ for(const f of fields){let v=x[f.key]??'';values[f.key]=v;data[f.label]=f.table?label(d,f.table,v):v}
+ Object.assign(data,extra(d,k,x),{Status:x.status})
+ return {id:x.id,data,values,edit:rights(u,k,x)}
+ })
+ const add=rights(u,k),needed=new Set([...(add?.keys||[]),...rows.flatMap(x=>x.edit?.keys||[])])
+ views[k]={title:s.title,states:s.states,rows,add,fields:fields.filter(f=>needed.has(f.key)).map(f=>({...f,choices:f.table?options(d,u,k,f,t):undefined,options:k==='cases'&&r==='exams'&&f.key==='kind'?['Exam misconduct']:f.options}))}
+ }
+ if(!['teacher','student','finance'].includes(r)){
+ const shared=d.shares.filter(x=>x.term===t&&x.recipient===r&&x.status==='Shared')
+ if(shared.length)plain('inbox','Reports from Finance',shared.map(x=>({Report:x.kind,Semester:t,Summary:x.snapshot,Note:x.note,Sent:x.sent})))
+ }
+ const size=(k,st)=>views[k]?.rows.filter(x=>!st||x.data.Status===st).length||0
+ const m=M.metrics(d,t)
+ const stats={
+ student:{'Semester GPA':M.gpa(d,p,t)??'Pending',CGPA:M.gpa(d,p)??'Pending','My balance · PKR':views.invoices?.rows.reduce((a,b)=>a+b.data['Due PKR'],0),'Open assignments':size('assignments','Open')},
+ teacher:{'My classes':size('offerings'),'My students':size('roster'),'Draft marks':size('grades','Draft'),'To grade':size('submissions','Submitted')},
+ hod:{'Courses':size('offerings'),'Enrolled':m.registered,'Marks to verify':size('grades','Submitted'),'Awaiting Dean':size('proposals','Submitted')},
+ dean:{'Faculty members':m.teachers,'Registered students':m.registered,'Attendance':m.attendance+'%','Pending approvals':size('proposals','Department endorsed')+size('proposals','Submitted')},
+ vc:{'Enrolled':m.registered,'Faculty':m.teachers,'Attendance':m.attendance+'%','Published results':m.published},
+ finance:{'Received · PKR':m.collected,'Outstanding · PKR':m.outstanding,'Paid salaries · PKR':m.payroll,'Awaiting payment':size('payroll','Approved')},
+ exams:{'Scheduled exams':size('exams','Scheduled'),'Ready to publish':size('grades','Verified'),'Published':size('grades','Published'),'Exam cases':size('cases')},
+ hr:{'Employees':m.teachers,'Leave requests':size('leave','Submitted'),'Draft salaries':size('payroll','Draft'),'Approved':size('payroll','Approved')}
+ }[r]||Object.fromEntries(Object.entries(views).slice(0,4).map(([k,v])=>[v.title,size(k)]))
+ const classes=r==='teacher'?d.offerings.filter(o=>o.teacher===p&&o.term===t).map(o=>({id:o.id,name:label(d,'subjects',o.subject),students:d.registrations.filter(z=>z.term===t&&enrolled(d,z.student,o.id,t)).map(z=>({id:z.student,name:label(d,'students',z.student),section:z.section}))})):[]
+ return {classes,views,stats,...(leadRoles.includes(r)&&!u.internal?leadership(d,u,t,views,stats):{}),term:t,rev:d.rev,role:r,username:u.username,name:u.person?label(d,r==='student'?'students':'teachers',p):u.username}
+}
+function save(d,u,t,{key:k,id,values,status}){
+ denied(rawKeys(u.role).includes(k)&&Object.hasOwn(D,k))
+ const old=id?d[k].find(x=>x.id===id):null
+ denied(!id||old&&permitted(d,u,k,old,t))
+ const a=rights(u,k,old);denied(a&&a.states.includes(status)&&Object.keys(values).every(b=>a.keys.includes(b)))
+ const x={...old,status}
+ for(const b of a.keys){
+ const f=D[k].fields.find(z=>z.key===b),v=String(values[b]??'').trim()
+ denied((v||f.optional)&&v.length<=3000,'Check '+f.label)
+ if(f.table&&v)denied(options(d,u,k,f,t).some(([id])=>id===v),'Invalid selection')
+ if(f.type==='date'&&v)denied(/^\d{4}-\d\d-\d\d$/.test(v)&&Number.isFinite(Date.parse(v)),'Invalid date')
+ x[b]=f.type==='number'&&v!==''?Number(v):v
+ }
+ if(!old){x.author=u.username;x.term=t
+ if(D[k].global||['payments','waivers','reconciliation'].includes(k))delete x.term
+ if(u.role==='student')for(const f of D[k].fields)if(f.table==='students')x[f.key]=u.person
+ if(u.role==='teacher'&&k==='leave')x.teacher=u.person
+ if(k==='submissions')x.marks=0
+ if(k==='shares'){x.snapshot=report(d,t,x.kind);x.sent=new Date().toISOString().slice(0,16)}
+ }
+ denied(permitted(d,u,k,x,t)||old&&['grades','proposals'].includes(k)&&!a.keys.length)
+ if(k==='m5_3'&&status==='Approved'){
+ const o=d.offerings.find(y=>y.term===t&&y.subject===x.v1&&y.status==='Open')
+ denied(o&&d.registrations.some(y=>y.term===t&&y.student===x.v0&&y.status==='Registered'),'Check registration and course offering')
+ const active=enrolled(d,x.v0,o.id,t)
+ denied(active===(x.v2==='Drop'),'This student already has the requested enrolment status')
+ if(active){denied(!d.grades.some(y=>y.student===x.v0&&y.offering===o.id&&y.status==='Published'),'Published courses cannot be dropped');d.exclusions.push({student:x.v0,offering:o.id})}
+ else d.exclusions=d.exclusions.filter(y=>y.student!==x.v0||y.offering!==o.id)
+ }
+ if(k==='meetings'){
+ denied(enrolled(d,x.student,x.offering,t),'Student is not enrolled in this class')
+ denied(!d.meetings.some(y=>y.id!==id&&y.offering===x.offering&&y.student===x.student&&y.date===x.date),'Attendance already recorded for this class and date')
+ denied(!old||old.student===x.student&&old.offering===x.offering,'Only the date and status may be corrected')
+ let a=d.attendance.find(y=>y.offering===x.offering&&y.student===x.student)
+ if(!a){M.save(d,'attendance',{term:t,student:x.student,offering:x.offering,held:1,attended:['Present','Late'].includes(status)?1:0,status:'Recorded'},null,u.username)}
+ else{const count=st=>['Present','Late'].includes(st)?1:0;M.save(d,'attendance',{...a,held:a.held+(old?0:1),attended:a.attended+count(status)-count(old?.status)},a.id,u.username)}
+ }
+ if(['grades','attendance'].includes(k))denied(enrolled(d,x.student,x.offering,t),'Student is not enrolled in this class')
+ if(k==='submissions')denied(old||d.assignments.some(y=>y.id===x.assignment&&y.status==='Open'),'Assignment is closed')
+ if(k==='cases'&&x.hearing)denied(x.hearing>=x.date,'Hearing cannot precede incident')
+ if(k==='payments'&&status==='Voided')denied(!d.reconciliation.some(y=>y.payment===x.id&&y.status==='Matched'),'Unmatch the bank entry first')
+ if(k==='payroll')denied(/^2026-(0[1-9]|1[0-2])$/.test(x.month)&&(Number(x.month.slice(-2))<=6)===t.startsWith('Spring'),'Use a payroll month in the selected semester')
+ if(k==='applications'&&status==='Admitted'){M.validate(d,k,x,id);Object.assign(old,x,{status:'Offered'});const sid=M.admit(d,old,u.username);const st=d.students.find(y=>y.id===sid);st.gender=x.gender||'Other';st.guardian=x.guardian||'To be updated';return sid}
+ if(k==='proposals'&&x.semesterNo!==' '&&x.semesterNo!=null&&x.semesterNo!=='')denied(x.semesterNo>=1,'Enter a positive semester number')
+ if(k==='proposals'&&status==='Returned')denied(x.review,'Explain what the HoD should revise.')
+ if(k==='actions'&&u.role==='teacher')denied(x.response,'Enter a progress update.')
+ if(k==='proposals'&&status==='Submitted')denied(!d.subjects.some(z=>z.code.toUpperCase()===x.code.toUpperCase()),'This subject code is already in use.')
+ if(k==='proposals')denied(Number.isInteger(x.credits)&&x.credits>=1&&x.credits<=6,'Credits must be between 1 and 6')
+ if(k==='proposals'&&status==='Implemented'){const {code,name,credits,clo,plo}=x;M.save(d,'subjects',{code,name,credits,clo,plo,status:'Active'},null,u.username)}
+ return M.save(d,k,x,id,u.username)
+}
+
+function seed(){
+ const d=initial();d.accounts={}
+ for(const role in portals){
+ const list=role==='teacher'?d.teachers:role==='student'?d.students:[null]
+ list.forEach((p,i)=>{let username=role+(p?String(i+1).padStart(2,'0'):'')
+ d.accounts[username]={username,role,person:p?.id||'',enabled:1,demo:true,version:'seed'}})}
+ return d
+}
+const encode=x=>new TextEncoder().encode(x)
+async function digest(pw,salt){
+ const key=await crypto.subtle.importKey('raw',encode(pw),'PBKDF2',false,['deriveBits'])
+ return btoa(String.fromCharCode(...new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',salt:encode(salt),iterations:100000,hash:'SHA-256'},key,256))))
+}
+return async function local(url,opts={}){
+ const request=new Request('https://demo.invalid'+url,opts),req={url}
+ const storage='fineums-local-1',auth='fineums-session-1'
+ const send=(x,status=200)=>Response.json(x,{status,headers:{'Cache-Control':'no-store'}})
+ try{
+
+ if(req.url==='/portals'){
+ const d=seed()
+ return send(Object.fromEntries(Object.entries(portals).map(([r,[name,desc]])=>[r,{name,desc,accounts:Object.values(d.accounts).filter(x=>x.role===r).map(a=>[a.username,a.person?label(d,r==='student'?'students':'teachers',a.person):name])}])))
+ }
+ denied(request.method==='POST'&&request.headers.get('content-type')==='application/json')
+ const raw=await request.text();denied(raw.length<64000)
+ const b=JSON.parse(raw),t=b.term||'Fall 2026',sid=request.headers.get('x-session')||'',now=Date.now()
+ denied(M.terms.includes(t))
+ let d=JSON.parse(localStorage.getItem(storage)||'null')||seed()
+ const user=n=>Object.hasOwn(d.accounts,n)?d.accounts[n]:null
+ const all=()=>Object.values(d.accounts).map(({username,role,person,enabled})=>({username,role,person,enabled}))
+ async function account(username,role,person,enabled,pw){
+ let a={...user(username),username,role,person,enabled,version:crypto.randomUUID()}
+ if(pw){a.demo=false;a.salt=crypto.randomUUID();a.hash=await digest(pw,a.salt)}
+ next.accounts[username]=a
+ }
+ function state(u,t){
+ const s=snapshot(d,u,t)
+ if(u.role==='teacher'&&!s.classes.length)s.alternate=d.offerings.find(x=>x.teacher===u.person)?.term
+ if(u.role==='admin'){
+ s.views.users={title:'Users & role assignments',states:['Active','Suspended'],add:true,rows:all().map(a=>({id:a.username,edit:true,values:a,data:{Username:a.username,Portal:portals[a.role][0],Identity:a.person||'Office',Status:a.enabled?'Active':'Suspended'}}))}
+ s.people={student:d.students.map(x=>[x.id,label(d,'students',x.id)]),teacher:d.teachers.map(x=>[x.id,label(d,'teachers',x.id)])}
+ s.stats={...s.stats,'Active logins':all().filter(x=>x.enabled).length,'Portal roles':Object.keys(portals).length,'Open cases':d.cases.filter(x=>x.status!=='Closed').length,'Pending requests':d.requests.filter(x=>x.status==='Submitted').length}
+ }
+ return s
+}
+
+ if(req.url==='/logout'){sessionStorage.removeItem(auth);
+return send({})}
+ if(req.url==='/login'){
+ const u=user(b.username)
+ if(!u?.enabled||u.role!==b.role||!(u.demo?b.password==='Demo-'+u.username+'-26!':await digest(b.password,u.salt)===u.hash))return send({error:'Check the account or choose another demo login.'},401)
+ const token=crypto.randomUUID()
+ sessionStorage.setItem(auth,JSON.stringify({token,username:u.username,expires:now+3600000,version:u.version}))
+ return send({...state(u,t),token})
+ }
+ const session=JSON.parse(sessionStorage.getItem(auth)||'null'),u=user(session?.username);denied(session?.token===sid)
+ if(!session||!u?.enabled||session.expires<now||u.version!==session.version)return send({error:'Sign in again.'},401)
+ if(req.url==='/state')return send(state(u,t))
+ if(req.url==='/backup'){denied(u.role==='admin');return send({...d,accounts:all()})}
+ denied(b.rev===d.rev,'Another portal saved changes. Refresh before saving.')
+ let next=structuredClone(d),ref,action
+ if(req.url==='/reset'){denied(u.username==='admin');next=seed();next.rev=d.rev;ref='Campus';action='Reset demo'}else
+  if(req.url==='/account'){
+ denied(u.role==='admin')
+ const {username:n,role:r,person:p,enabled:e,password:pw}=b
+ denied(/^[a-z][a-z0-9_.-]{2,39}$/.test(n)&&Object.hasOwn(portals,r)&&[0,1].includes(e),'Invalid account or role')
+ denied(b.id?b.id===n&&user(n):!user(n),'Username already exists or was changed')
+ denied(n!==u.username||r==='admin'&&e===1,'Keep your own administrator access active')
+ denied(typeof pw==='string'&&((b.id&&!pw)||pw.length>=10&&pw.length<=128),'Enter a password of 10 to 128 characters')
+ const people=r==='student'?d.students:r==='teacher'?d.teachers:null
+ denied(people?people.some(x=>x.id===p&&x.status==='Active'):p==='','Select an active identity')
+ denied(n!=='admin','Keep the demo recovery account unchanged');await account(n,r,p,e,pw);ref=n;action=(b.id?'Updated':'Created')+' · '+r+(e?'':' · suspended')
+
+ }else if(req.url==='/save'){
+ ref=save(next,u,t,b);action=b.key+' · '+b.status
+ }else if(req.url==='/generate'){
+ let n=0
+ if(u.role==='finance'&&b.key==='invoices'){
+ for(const x of next.registrations.filter(y=>y.term===t&&y.status==='Registered')){
+ if(next.invoices.some(y=>y.student===x.student&&y.term===t))continue
+ save(next,u,t,{key:'invoices',status:'Issued',values:{student:x.student,term:t,tuition:75000,lab:6000,library:2500,transport:4000,due:t.startsWith('Fall')?'2026-12-31':'2026-06-30'}});n++}
+ }else if(u.role==='hr'&&b.key==='payroll'){
+ for(const x of next.teachers.filter(y=>y.status==='Active')){
+ if(next.payroll.some(y=>y.teacher===x.id&&y.month===b.month))continue
+ save(next,u,t,{key:'payroll',status:'Draft',values:{teacher:x.id,term:t,month:b.month,basic:x.basic,allowance:15000,tax:10000}});n++}
+ }else throw Error('Access denied')
+ ref=n+' created';action=b.key+' generation'
+ }else if(req.url==='/rules'){
+ denied(['teacher','hod'].includes(u.role))
+ const policy=snapshot(next,u,t).views.eligibility
+ const selected=policy.rules.filter(x=>x.id===b.offering||u.role==='hod'&&b.offering==='all')
+ denied(selected.length>0,'Choose an assigned subject')
+ for(const v of [b.attendance,b.assignment])denied(/^\d{1,3}(\.\d{1,2})?$/.test(String(v))&&Number(v)<=100,'Use percentages from 0 to 100')
+ for(const c of selected)next.criteria[c.id]={attendance:+b.attendance,assignment:+b.assignment,author:u.username}
+ ref=b.offering;action='Eligibility '+t+' · attendance '+b.attendance+'% · assignments '+b.assignment+'%'
+ }else if(req.url==='/roll'){
+ denied(u.role==='teacher'&&Array.isArray(b.entries))
+ const course=snapshot(next,u,t).classes.find(x=>x.id===b.offering)
+ denied(course&&b.entries.length>0&&b.entries.length<=course.students.length&&new Set(b.entries.map(x=>x.student)).size===b.entries.length)
+ denied(/^2026-\d\d-\d\d$/.test(b.date)&&Number.isFinite(Date.parse(b.date))&&new Date(b.date).toISOString().slice(0,10)===b.date&&(Number(b.date.slice(5,7))<=6)===t.startsWith('Spring'),'Select a class date in the current semester.')
+ for(const {student,status} of b.entries){
+ denied(course.students.some(x=>x.id===student))
+ const old=next.meetings.find(x=>x.offering===b.offering&&x.student===student&&x.date===b.date)
+ if(old?.status!==status)save(next,u,t,{key:'meetings',id:old?.id,values:{offering:b.offering,student,date:b.date},status})
+ }
+ ref=b.entries.length+' attendance records';action=b.offering+' · '+b.date
+ }else if(req.url==='/batch'){
+ denied(['teacher','hod','exams'].includes(u.role))
+ const v=snapshot(next,u,t).views.grades
+ const rows=v.rows.filter(x=>x.edit&&x.values.offering===b.offering)
+ denied(rows.length,'No eligible marks')
+ for(const x of rows)save(next,u,t,{key:'grades',id:x.id,values:Object.fromEntries(x.edit.keys.map(k=>[k,x.values[k]])),status:u.role==='teacher'?'Submitted':x.edit.states[0]})
+ ref=b.offering;action='Grades · '+rows.length+' records'
+ }else throw Error('Access denied')
+
+ next.events.unshift({Date:new Date().toISOString(),User:u.username,Action:action,Record:ref});next.rev++
+ denied((JSON.parse(localStorage.getItem(storage)||'null')?.rev??1)===d.rev,'Refresh before saving.')
+ localStorage.setItem(storage,JSON.stringify(next))
+ d=next
+ return send({...state(user(u.username),t),saved:ref})
+ }catch(e){return send({error:e.message},403)}
+}
+})();
+
+let local=false
+async function directory(){
+ const banner=document.getElementById('mode')
+ if(location.protocol!=='file:' && sessionStorage.mode!=='local'){
+ try{
+ const result=await fetch('/service/portals',{signal:AbortSignal.timeout(4500),cache:'no-store'})
+ const list=await result.json()
+ if(!result.ok || !list.teacher?.accounts || !list.chairman)throw Error()
+ banner.textContent='Shared demo · Use fictional data only'
+ return list
+ }catch{}
+ }
+ local=true
+ sessionStorage.mode='local'
+ banner.innerHTML='Local demo · Changes stay in this browser. <button id="retry">Retry shared connection</button>'
+ document.getElementById('retry').onclick=()=>{sessionStorage.removeItem('mode');sessionStorage.removeItem('ums');location.reload()}
+ return (await localAPI('/portals')).json()
+}
+function requestAPI(path,options){return local?localAPI(path,options):fetch('/service'+path,options)}
+;(()=>{'use strict'
+const root=document.querySelector('#app'),esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
+let portals,s,portal='',term='Fall 2026',key='',query='',filter='',page=0
+const button=(txt,a,cls='')=>'<button type="button" class="btn '+cls+'" data-a="'+esc(a)+'">'+esc(txt)+'</button>'
+const options=(rows,v)=>rows.map(q=>{const [a,b]=Array.isArray(q)?q:[q,q];return '<option value="'+esc(a)+'" '+(String(a)===String(v)?'selected':'')+'>'+esc(b)+'</option>'}).join('')
+const title=r=>portals[r].name
+function notice(txt){const t=document.createElement('div');t.className='toast';t.textContent=txt;document.body.append(t);setTimeout(()=>t.remove(),4000)}
+async function api(path,data={}){
+ const res=await requestAPI('/'+path,{method:'POST',headers:{'X-Session':sessionStorage.ums||'','Content-Type':'application/json'},body:JSON.stringify({term,rev:s?.rev,...data})})
+ const x=await res.json()
+ if(x.token)sessionStorage.ums=x.token;if(!res.ok){if(res.status===401&&path!=='login')home();throw Error(x.error)}
+ return x
+}
+const glyphs={
+chairman:'M3 6l5 5 4-8 4 8 5-5-2 11H5z M6 21h12',
+vc:'M2 8l10-5 10 5H2z M5 11v7m5-7v7m4-7v7m5-7v7M3 21h18',
+admin:'M12 2l8 3v6q0 7-8 11-8-4-8-11V5z M8 11l3 3 5-5',
+dean:'M2 5q5-2 10 1 5-3 10-1v14q-5-2-10 1-5-3-10-1z M12 6v14',
+hod:'M9 3h6v5H9z M12 8v4 M5 16v-4h14v4 M2 16h6v5H2z M16 16h6v5h-6z',
+teacher:'M9 4h13v13h-7 M13 8h5 M6 7a3 3 0 1 0 .01 0 M2 21v-4q0-2 3-2h5l5-4 M9 21v-5',
+student:'M2 9l10-5 10 5-10 5z M6 11v6q6 5 12 0v-6 M22 9v8',
+exams:'M9 5H5v16h14V5h-4 M9 3h6v4H9z M8 14l3 3 5-6',
+affairs:'M9 4a4 4 0 1 0 .01 0M2 21q0-6 7-6t7 6 M16 5q6 3 0 6 M18 15q4 1 4 6',
+registrar:'M3 6h18v14H3z M7 10h5m-5 4h3m4 1 2 2 3-5',
+curriculum:'M3 7l9-5 9 5-9 5z M3 12l9 5 9-5M3 17l9 5 9-5',
+finance:'M3 7h18v13H3V6l15-3v4 M21 12h-6v4h6',
+hr:'M12 3a4 4 0 1 0 .01 0M4 21q0-7 8-7t8 7',
+library:'M3 4h4v16H3z M10 4v16 M13 5l4-1 5 15-4 1z',
+campus:'M3 21V8h5V3h8v5h5v13z M10 21v-6h4v6 M12 7v3M5 12h1m12 0h1',
+supply:'M3 7l9-5 9 5v10l-9 5-9-5z M3 7l9 5 9-5M12 12v10 M7 5l10 5',
+research:'M8 3h8M10 3v7L3 20q0 1 2 1h14q2 0 2-1l-7-10V3M7 15h10',
+lock:'M5 10h14v11H5z M8 10V7a4 4 0 0 1 8 0v3M12 15v2',
+arrow:'M4 12h16m-6-6 6 6-6 6',search:'M10 3a7 7 0 1 0 .01 0M15 15l6 6',
+help:'M12 2a10 10 0 1 0 .01 0M9 9a3 3 0 1 1 4 3q-1 0-1 2M12 17h.01'
+}
+const icon=k=>'<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+glyphs[k]+'"/></svg>'
+const logo='<div class="brandmark">'+icon('student')+'</div>'
+const order=Object.keys(glyphs).slice(0,17)
+const groups={'All portals':order,Leadership:['chairman','vc','dean','hod'],Academics:['teacher','student','exams','curriculum','research'],Administration:['admin','registrar','finance','hr','supply'],Services:['affairs','library','campus']}
+const colors=['#315ee9','#7646ce','#008779','#c36110','#1475b9','#bc4083','#168357','#6354ce']
+const summaries=['University performance and finances','Strategy and approvals','User accounts and oversight','Faculty and curriculum reviews','Courses and teaching allocation','Classes, attendance and marks','Courses, results and services','Exam schedules and results','Student requests and conduct','Admissions and enrolment','Programmes and course proposals','Fees and financial reports','Recruitment, leave and payroll','Catalogue, loans and reservations','Transport, dining and facilities','Purchasing, stock and deliveries','Grants, quality and policy reviews']
+function panorama(){
+const repeat=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('')
+const wing='<path fill="#95bbee" d="M0 123h215v97H0z"/><path fill="#618dd0" d="M-8 125l18-24h190l23 24z"/><path fill="#d7eaff" d="M-5 125h224v6H-5z"/>'+repeat(9,i=>'<path fill="#507ec0" d="M'+(9+i*23)+' 142h11v21h-11z m0 35h11v30h-11z"/>')
+return '<svg class="sky" viewBox="0 0 710 220" aria-hidden="true"><circle cx="435" cy="121" r="112" fill="#fff" opacity=".56"/><path fill="#c0dcfe" d="M0 211Q80 116 171 152T420 139T710 134V220H0Z"/><path fill="white" opacity=".8" d="M92 99q19-19 33-11 18-37 47-8 19-5 35 19zM515 60q12-13 24-10 19-30 45 0 20-2 30 10z"/><path stroke="#4d7ab1" fill="none" stroke-width="2" d="M205 48q7-1 12 5 5-7 12-7M239 29q5 0 9 4 5-6 10-6M535 94q6-1 11 5 5-7 11-7"/><g transform="translate(106 0)">'+wing+'</g><g transform="translate(438 0)">'+wing+'</g><path fill="#739cdc" d="M312 202V82h134v120z"/><path fill="#e9f5ff" d="M341 98V52h76v46z"/><path fill="#335da1" d="M335 54q4-28 44-33 40 5 44 33zM378 23V4h2v19"/><circle cx="379" cy="71" r="14" fill="#fff" stroke="#527cc2" stroke-width="4"/><path stroke="#294f91" stroke-width="2" d="M379 62v10l7 3"/><path fill="#315994" d="M266 205v-82h226v82z"/><path fill="#b4d4f8" stroke="#f0f8ff" stroke-width="5" d="M253 121l126-37 126 37z"/><path fill="#638eca" d="M293 115l86-24 86 24z"/>'+repeat(6,i=>'<path fill="#e0f1ff" d="M'+(269+i*41)+' 129h16v69h-16z m-3 0v6h22v-6z m0 63v7h22v-7z"/>')+'<path fill="#b1d4ff" d="M253 123h252v7H253zM258 199h242v6H258zM249 208h260v6H249zM240 216h278v5H240z"/>'+[60,104,143,194,560,603,660,699].map((x,i)=>'<g transform="translate('+x+' 220) scale('+[.52,.86,1.18,.61,.79,1.35,.93,.69][i]+')"><path fill="'+(i%2?'#3e75b7':'#609cce')+'" d="M-28-42Q-36-58-21-79Q-3-142 19-89Q51-27 0-26Q-18-25-28-42"/><path stroke="#2c598f" stroke-width="4" fill="none" d="M0 0v-82M0-40l-16-20M0-54l13-17"/></g>').join('')+'<path fill="#2a5793" d="M0 220q70-35 123-20 55-31 117 20M515 220q43-33 86-17 65-30 109-9v26z"/></svg>'
+}
+const defaultUser=r=>r==='student'?'student01':r==='teacher'?'teacher06':r
+function home(){
+ sessionStorage.removeItem('ums');s=null;key='';portal='';term='Fall 2026';document.querySelector('.modal')?.remove()
+ root.innerHTML='<div class="directory"><header><div class="bound">'+logo+'<strong>University OS</strong><span class="spacer"></span><span class="demo">Demo mode</span><button data-a="help">'+icon('help')+'<span>Help</span></button></div></header><section class="banner"><div class="bound">'+panorama()+'<div><h1>Choose your portal</h1><p>Select a demo account to sign in with one click.</p></div></div></section><main class="bound"><div class="tools"><div class="tabs">'+Object.keys(groups).map((g,i)=>'<button aria-pressed="'+!i+'">'+g+'</button>').join('')+'</div><label>'+icon('search')+'<input type="search" placeholder="Search portals" aria-label="Search portals or accounts"></label></div><div class="cards"></div><p class="foot">University OS · Pakistan Campus · Fictional data only</p></main></div>'
+ let group='All portals'
+ const search=root.querySelector('input')
+ function fill(){
+ const q=search.value.trim().toLowerCase()
+ root.querySelector('.cards').innerHTML=groups[group].map(r=>{
+ const p=portals[r],i=order.indexOf(r),match=p.accounts.find(x=>x.join(' ').toLowerCase().includes(q))
+ if(!match&&!(p.name+' '+summaries[i]+' '+r).toLowerCase().includes(q))return ''
+ const n=q&&match?match[0]:defaultUser(r)
+ return '<article style="--accent:'+colors[i%8]+'"><button class="role" data-a="portal:'+r+'"><span>'+icon(r)+'</span><b>'+esc(p.name)+'</b></button><p>'+summaries[i]+'</p><button class="cred" data-a="quick:'+n+'" aria-label="Sign in as '+n+'"><span>'+icon('hr')+n+'</span><span>'+icon('lock')+'Demo-'+n+'-26!</span></button><div class="cardfoot"><button class="enter" data-a="quick:'+n+'">Sign in '+icon('arrow')+'</button>'+(p.accounts.length>1?'<button class="more" data-a="portal:'+r+'">'+p.accounts.length+' accounts</button>':'')+'</div></article>'
+ }).join('')||'<p>No matching portals. Try another name or category.</p>'
+ }
+ search.oninput=fill
+ root.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{group=b.textContent;root.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));fill()})
+ fill();window.scrollTo(0,0)
+}
+function picker(r){
+ const d=document.createElement('dialog');d.className='picker'
+ d.innerHTML='<div class="row"><h2>'+esc(r?title(r):'Using the demo')+'</h2><span class="spacer"></span>'+button('Close','dismiss')+'</div>'+(r?'<p>Choose an account to sign in.</p>'+(portals[r].accounts.length>1?'<input type="search" placeholder="Find a name or username" aria-label="Find account">':'')+'<div class="choices"></div>'+button('Sign in manually','manual:'+r):'<p>Choose Sign in or click either credential to open a portal. Select the account count to see every teacher or student.</p><p>Sign out to switch roles. Check the storage mode above before making changes. Use fictional information only.</p>')
+ document.body.append(d);d.onclose=()=>d.remove()
+ if(r){const drawChoices=(q='')=>d.querySelector('.choices').innerHTML=portals[r].accounts.filter(x=>x.join(' ').toLowerCase().includes(q.toLowerCase())).map(([n,name])=>'<button class="choice" data-a="quick:'+n+'"><b>'+esc(name)+'</b><span>'+n+' · Demo-'+n+'-26!</span></button>').join('')||'No matches'
+ drawChoices();if(d.querySelector('input'))d.querySelector('input').oninput=e=>drawChoices(e.target.value)}
+ d.showModal()
+}
+function login(r){portal=r;root.innerHTML='<main class="landing"><form class="login">'+button('← All portals','home')+'<h1>'+esc(title(r))+'</h1><label>Username<input required name="username" autocomplete="username"></label><label>Password<input type="password" required name="password" autocomplete="current-password"></label><div class="error"></div><button class="btn primary">Sign in</button></form></main>';const f=document.querySelector('form');f.onsubmit=async e=>{e.preventDefault();try{s=await api('login',{role:r,...Object.fromEntries(new FormData(f))});if(s.alternate){term=s.alternate;s=await api('state')}go('')}catch(e){f.querySelector('.error').textContent=e.message}}}
+let courseFilter=''
+let sortKey='',sortDir=1;function go(k){sortKey='';courseFilter='';key=k;page=0;query=filter='';render();window.scrollTo(0,0)}
+function overview(){
+ const links=[['departments','Department performance'],['staff','Individual staff'],['progress','Student progress'],['pipeline','Admissions'],['money','Finance'],['compare','Compare semesters']]
+ if(s.views.users)links.push(['users','Manage users'])
+ const units=s.views.departments.rows.map(({data:x})=>'<button class="unit" data-a="unit:'+esc(x.Department)+'"><span><b>'+esc(x.Department)+'</b><small>'+esc(x.Measure)+'</small></span><span class="track"><i style="width:'+(x.Total?100*x.Done/x.Total:0)+'%"></i></span><b>'+x.Done+' / '+x.Total+'</b></button>').join('')
+ const funds=s.views.money.rows.slice(0,5).map(({data:x})=>'<div class="fund"><span>'+esc(x.Measure)+'</span><b>'+x.PKR.toLocaleString()+'</b></div>').join('')
+ return '<div class="jump">'+links.map(([k,l])=>button(l,'go:'+k)).join('')+'</div><div class="two"><section class="panel"><div class="panelhead"><h2>Department progress</h2>'+button('Report','go:departments')+'</div><div class="panelbody">'+units+'</div></section><div><section class="panel"><div class="panelhead"><h2>Finance · PKR</h2>'+button('Ledger','go:ledger')+'</div><div class="panelbody">'+funds+'</div></section><section class="panel"><div class="panelhead"><h2>Admissions</h2>'+button('Applications','go:applications')+'</div><div class="panelbody">'+['Submitted','Verified','Offered','Admitted','Rejected'].map(st=>'<div class="fund"><span>'+st+'</span><b>'+s.views.applications.rows.filter(x=>x.data.Status===st).length+'</b></div>').join('')+'</div></section><section class="panel"><div class="panelhead"><h2>Academic performance</h2></div><div class="panelbody">'+s.views.performance.rows.map(({data:x})=>'<div class="fund"><span>'+esc(x.Subject)+'</span><b>'+esc(x['Attendance %'])+'%</b></div>').join('')+'<p class="sub">Attendance by subject</p></div></section></div></div>'
+}
+
+function academicHome(){
+ if(s.role==='teacher'){
+ const a=s.views.attendance.rows
+ return '<section class="panel"><div class="panelhead"><div><h2>Student attendance</h2><p class="sub">'+esc(term)+' · '+a.length+' course attendance records</p></div><div class="row">'+button('View register','go:attendance')+(s.classes?.length?button('Mark attendance','roll','primary'):'')+'</div></div>'+(s.classes?.length?'<div class="panelbody">'+s.classes.map(c=>'<div class="fund"><b>'+esc(c.name)+'</b><span>'+c.students.length+' students</span>'+button('Take roll','roll:'+c.id,'sm primary')+'</div>').join('')+'</div>'+table(a.slice(0,5).map(x=>({data:{Student:x.data.Student,Held:x.values.held,Attended:x.values.attended,'Attendance %':x.data['Attendance %']}})),false):'<div class="panelbody">No classes assigned this semester. '+(s.alternate?button('Open '+s.alternate,'switch:'+s.alternate):'Ask the HoD for a class allocation.')+'</div>')+'</section>'
+ }
+ if(s.role==='hod'||s.role==='dean'){
+ const dean=s.role==='dean'
+ return '<section class="panel"><div class="panelhead"><h2>Academic work</h2></div><div class="panelbody row">'+(dean?button('Review curriculum','go:proposals','primary')+button('Assign academic action','create:actions')+button('Add outcome review','create:outcomes')+button('New corrective action','create:m12_3'):button('Create curriculum proposal','create:proposals','primary')+button('Add programme','create:programmes')+button('Assign class','create:offerings'))+'</div></section>'
+ }
+ return ''
+}
+function takeRoll(course){
+ const box=document.createElement('div');box.className='modal'
+ const initial=term.startsWith('Fall')?'2026-12-24':'2026-05-15'
+ box.innerHTML='<section class="dialog"><div class="dialogheader"><h2>Mark student attendance</h2>'+button('Close','close')+'</div><div class="filters"><select aria-label="Class" id="chooseClass">'+options(s.classes.map(c=>[c.id,c.name]),course)+'</select><input aria-label="Class date" id="classDate" type="date" value="'+initial+'"><select id="chooseSection" aria-label="Section"></select></div><div class="filters">'+button('Mark displayed present','present')+'<span id="rollCount"></span></div><div id="register" style="max-height:44vh;overflow:auto"></div><div class="error"></div><div class="dialogfooter">'+button('Save attendance','saveRoll','primary')+'</div></section>'
+ document.body.append(box)
+ const el=id=>box.querySelector('#'+id),cls=()=>s.classes.find(c=>c.id===el('chooseClass').value),selects=()=>Array.from(box.querySelectorAll('[data-person]'))
+ function count(){el('rollCount').textContent=selects().filter(z=>z.value).length+' / '+selects().length+' marked'}
+ function load(){
+ const c=cls(),day=el('classDate').value,section=el('chooseSection').value
+ const saved=s.views.meetings.rows.filter(x=>x.values.offering===c.id&&x.values.date===day)
+ el('register').innerHTML='<table><thead><tr><th>Student</th><th>Section</th><th>Status</th></tr></thead><tbody>'+c.students.filter(p=>!section||p.section===section).map(p=>'<tr><td>'+esc(p.name)+'</td><td>'+esc(p.section)+'</td><td><select aria-label="'+esc(p.name)+'" data-person="'+esc(p.id)+'">'+options([['','Unmarked'],'Present','Absent','Late','Excused'],saved.find(x=>x.values.student===p.id)?.data.Status||'')+'</select></td></tr>').join('')+'</tbody></table>'
+ count()
+ }
+ function reset(){el('chooseSection').innerHTML=options([['','All sections'],...new Set(cls().students.map(x=>x.section))],'');load()}
+ el('chooseClass').onchange=reset;el('classDate').onchange=el('chooseSection').onchange=load;el('register').onchange=count
+ box.querySelector('[data-a=present]').onclick=()=>{selects().forEach(z=>{if(!z.value)z.value='Present'});count()}
+ box.querySelector('[data-a=saveRoll]').onclick=async e=>{
+ const entries=selects().map(z=>({student:z.dataset.person,status:z.value}))
+ if(!entries.length||entries.some(x=>!x.status))return notice('Mark all displayed students before saving.')
+ e.target.disabled=true
+ try{s=await api('roll',{offering:cls().id,date:el('classDate').value,entries});box.remove();go('meetings');notice('Saved '+s.saved)}catch(err){box.querySelector('.error').textContent=err.message;e.target.disabled=false}
+ }
+ reset()
+}
+
+function criteriaPanel(v){
+ const rule=v.rules.find(r=>r.id===courseFilter)
+ return '<div class="panelbody"><div class="row"><label>Subject <select id="subjectFilter">'+options([['','All subjects'],...v.rules.map(r=>[r.id,r.name])],courseFilter)+'</select></label>'+(v.manage&&v.rules.length?button('Set eligibility rules','rules','primary'):'')+'</div><p class="sub">'+(rule?'Minimum attendance '+rule.attendance+'% · Minimum assignment average '+rule.assignment+'% · Set by '+esc(rule.author):'Both thresholds must be met in each subject.')+' Assignment averages use graded submissions only. Missing evidence stays pending unless a known score already falls short.</p><div class="row">'+v.states.map(st=>'<span class="badge '+(st==='Eligible'?'good':st==='Pending'?'warn':'bad')+'">'+st+' · '+v.rows.filter(x=>(!courseFilter||x.course===courseFilter)&&x.data.Status===st).length+'</span>').join('')+'</div></div>'
+}
+function rulesForm(){
+ const v=s.views.eligibility,d=document.createElement('div')
+ d.className='modal'
+ d.innerHTML='<section class="dialog"><div class="dialogheader"><h2>Eligibility rules · '+esc(term)+'</h2>'+button('Close','close')+'</div><form><div class="dialogform">'+field({key:'offering',label:'Apply to',choices:[...v.rules.map(r=>[r.id,r.name]),...(s.role==='hod'?[["all","All offered subjects this semester"]]:[])]},courseFilter||v.rules[0].id)+field({key:'attendance',label:'Minimum attendance (%)',type:'number',step:0.01,max:100},80)+field({key:'assignment',label:'Minimum assignment average (%)',type:'number',step:0.01,max:100},50)+'</div><div class="error"></div><div class="dialogfooter">'+button('Use 80% / 50%','defaults')+'<button class="btn primary">Save rules</button></div></form></section>'
+ document.body.append(d)
+ const f=d.querySelector('form'),fill=r=>{f.elements.attendance.value=r?.attendance??80;f.elements.assignment.value=r?.assignment??50}
+ f.elements.offering.onchange=()=>fill(v.rules.find(r=>r.id===f.elements.offering.value));f.elements.offering.onchange()
+ d.querySelector('[data-a=defaults]').onclick=()=>fill()
+ f.onsubmit=async e=>{e.preventDefault();const data=Object.fromEntries(new FormData(f));if(data.offering==='all'&&!confirm('Replace all subject rules in '+term+'?'))return
+ try{s=await api('rules',data);d.remove();courseFilter=data.offering==='all'?'':data.offering;filter=query='';page=0;render();notice('Eligibility recalculated')}catch(err){d.querySelector('.error').textContent=err.message}}
+}
+function filterSpec(v){
+ const col=v.states?.length?'Status':['Status','Registration','Department','Section','Programme','Semester','Faculty','User','Debit'].find(k=>v.rows.some(x=>x.data[k]))
+ const choices=col?[...new Set([...(v.states||[]),...v.rows.map(x=>x.data[col])].filter(Boolean))]:[]
+ return {col,choices}
+}
+
+function render(){
+ if(!s.views[key])key=''
+ const v=s.views[key],role=title(s.role),entries=Object.entries(s.views).sort(([a],[b])=>Number(b==='users')-Number(a==='users'))
+ root.innerHTML='<div class="layout"><aside class="sidebar"><div class="brand">'+logo+'<div><strong>University OS</strong><small>'+esc(role)+'</small></div></div><div class="nav">'+(s.lead?'<input aria-label="Find a report" placeholder="Find a report…" id="findReport">':'')+[['',{title:'Overview'}],...entries].map(([k,o])=>'<button data-a="go:'+k+'" class="'+(key===k?'active':'')+'">'+esc(o.title)+'</button>').join('')+'</div><div class="sidefoot">'+button('Sign out','out')+'</div></aside><main class="main"><div class="topbar"><div class="dock">'+button('☰','menu','hamb')+'<b>'+esc(role)+'</b><span class="sub">'+esc(s.name)+'</span></div><div class="row"><select id="term" aria-label="Semester">'+options(['Spring 2026','Fall 2026'],term)+'</select>'+(s.role==='admin'?button('Backup','backup')+(s.username==='admin'?button('Reset demo','reset'):''):'')+button('Refresh','refresh')+button('Sign out','out')+'</div></div><div class="workspace"><div class="header"><div><div class="eyebrow">'+esc(role)+' portal</div><h1>'+esc(v?.title||(s.lead?'University overview':'Overview'))+'</h1><p class="sub">'+esc(portals[s.role].desc)+'</p></div><div class="row">'+(key==='invoices'&&s.role==='finance'?button('Generate missing challans','generate'):key==='payroll'&&s.role==='hr'?button('Generate salary drafts','generate'):'')+(s.role==='teacher'&&['attendance','meetings'].includes(key)&&s.classes?.length?button('Mark attendance','roll','primary'):'')+(v?.add?button(key==='users'?'Create user':key==='shares'?'Share report':key==='cases'?'Report incident':key==='proposals'?'Create curriculum proposal':'+ Add record','new','primary'):'')+'</div></div><div id="content"></div></div></main></div>'
+ const c=document.querySelector('#content');mountReports(c)
+ if(s.lead)document.querySelector('#findReport').oninput=e=>document.querySelectorAll('.nav button').forEach(b=>b.style.display=b.textContent.toLowerCase().includes(e.target.value.toLowerCase())?'flex':'none')
+ if(!v){c.innerHTML=(s.views.eligibility?'<div class="row" style="margin-bottom:16px">'+button('Student eligibility','go:eligibility','primary')+'<span class="sub">'+s.views.eligibility.rows.filter(x=>x.data.Status==='Eligible').length+' of '+s.views.eligibility.rows.length+' subject registrations eligible</span></div>':'')+'<div class="grid">'+Object.entries(s.stats).map(([n,x])=>'<div class="metric"><div class="label">'+esc(n)+'</div><div class="number">'+esc(typeof x==='number'?x.toLocaleString():x)+'</div></div>').join('')+'</div>'+academicHome()+(s.lead?overview():'')+'<section class="panel"><div class="panelhead"><h2>My workspace</h2></div><div class="panelbody"><div class="quick">'+entries.map(([k,o])=>'<button data-a="go:'+k+'"><b>'+esc(o.title)+' →</b><small>'+o.rows.length+' records</small></button>').join('')+'</div></div></section>';return}
+ const {col,choices}=filterSpec(v)
+ const batch=key==='grades'&&v.rows.some(x=>x.edit)
+ const map={departments:'Each rate uses the measure shown for that office. A dash means no denominator or no budget record. Operating costs are budget inputs, separate from posted ledger entries.',staff:'Teaching progress uses published grades. Office progress uses HR-reviewed work targets. Appraisals are separate review scores.',money:'Posted bank outflows already include paid payroll. Budget expenses are tracked independently.',grades:'Teacher submits marks → Head of Department verifies → Examinations publishes. Returned marks go back to the teacher.',cases:'Report → notice → hearing → decision → appeal or closure. Internal evidence stays with the reviewing offices.',shares:'Select a recipient office to share a dated summary for this semester. Revocation removes it from the recipient’s inbox.',proposals:'HoD creates and submits → Dean approves or returns for revision → Curriculum Office implements the approved subject.',payroll:'HR prepares and approves pay. Finance records disbursement.',users:'Assign a portal role. Student and teacher accounts also require a linked identity. Editing a user ends their other sessions.'}
+ c.innerHTML=(key==='eligibility'?'<section class="panel">'+criteriaPanel(v)+'</section>':'')+(map[key]?'<div class="notice">'+esc(map[key])+'</div>':'')+'<section class="panel"><div class="filters"><input id="q" class="search" aria-label="Search records" placeholder="Search records" value="'+esc(query)+'">'+(choices.length?'<select id="filter" aria-label="'+esc(col)+'">'+options([['',col==='Status'?'All statuses':'All · '+col],...choices],filter)+'</select>':'')+'<span class="spacer"></span>'+button('Excel','excel')+button('Export CSV','csv')+button('Print / PDF','print')+'</div>'+(batch?'<div class="filters"><select id="course">'+options([...new Map(v.rows.filter(x=>x.edit).map(x=>[x.values.offering,x.data['Semester offering']])).entries()])+'</select>'+button(({teacher:'Submit',hod:'Verify',exams:'Publish'})[s.role]+' all eligible marks in class','batch','primary')+'</div>':'')+'<div id="records"></div></section>'
+ document.querySelector('#q').oninput=e=>{query=e.target.value;page=0;draw()}
+ if(key==='eligibility')document.querySelector('#subjectFilter').onchange=e=>{courseFilter=e.target.value;page=0;render()}
+ if(choices.length)document.querySelector('#filter').onchange=e=>{filter=e.target.value;page=0;draw()}
+ draw()
+}
+function rows(){const {col}=filterSpec(s.views[key]);return s.views[key].rows.filter(x=>(!courseFilter||key!=='eligibility'||x.course===courseFilter)&&(!filter||String(x.data[col])===filter)&&Object.values(x.data).join(' ').toLowerCase().includes(query.toLowerCase())).sort((a,b)=>sortKey?sortDir*String(a.data[sortKey]).localeCompare(String(b.data[sortKey]),'en',{numeric:true}):0)}
+function table(list,buttons){
+ if(!list.length)return '<div class="empty">No matching records.</div>'
+ return '<div class="tablewrap"><table><thead><tr>'+(buttons?'<th>Actions</th>':'')+Object.keys(list[0].data).map(k=>'<th>'+(buttons?button(k+(sortKey===k?(sortDir>0?' ↑':' ↓'):''),'sort:'+k,'sm'):esc(k))+'</th>').join('')+'</tr></thead><tbody>'+list.map(x=>'<tr>'+(buttons?'<td><div class="row">'+(key==='invoices'&&s.role==='finance'&&x.data['Due PKR']>0?button('Collect','collect:'+x.id,'sm primary'):'')+(x.edit?button(key==='proposals'&&s.role==='dean'?'Approve / return':x.edit.states?.length===1&&x.edit.keys.length===0?x.edit.states[0]:'Edit / review','edit:'+x.id,'sm primary'):'')+button('View','detail:'+x.id,'sm')+'</div></td>':'')+Object.entries(x.data).map(([k,v])=>'<td>'+(k==='Status'?'<span class="badge">'+esc(v)+'</span>':esc(v))+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'
+}
+function draw(){const a=rows();page=Math.max(0,Math.min(page,Math.ceil(a.length/25)-1));document.querySelector('#records').innerHTML=table(a.slice(page*25,page*25+25),a.some(x=>x.id))+'<div class="pagination">'+a.length+' records · Page '+(page+1)+'<span class="spacer"></span>'+(page?button('Previous','prev'):'')+((page+1)*25<a.length?button('Next','next'):'')+'</div>'}
+function print(body,heading=s.views[key]?.title){const p=document.createElement('div');p.className='reportprint';p.innerHTML='<h1>University OS · '+esc(heading)+'</h1><p>'+esc(term)+' · '+esc(title(s.role))+'</p>'+body;document.body.append(p);document.body.classList.add('printing');window.print();document.body.classList.remove('printing');p.remove()}
+function csv(a=rows(),filename=key){if(!a.length)return notice('No matching rows')
+ const quote=x=>{let v=String(x??'');if(/^\s*[=+@\-]/.test(v))v="'"+v;return '"'+v.replace(/"/g,'""')+'"'}
+ const data=[Object.keys(a[0].data),...a.map(x=>Object.values(x.data))].map(r=>r.map(quote).join(',')).join('\r\n')
+ const link=document.createElement('a');link.href=URL.createObjectURL(new Blob(['\uFEFF'+data],{type:'text/csv'}));link.download=filename+'-'+term+'.csv';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),2000)}
+function field(f,v){
+ const a=' name="'+esc(f.key)+'" '+(f.optional?'':'required'),opts=f.choices||f.options
+ return '<label class="field">'+esc(f.label)+(opts?'<select'+a+'><option value="">Choose…</option>'+options(opts,v)+'</select>':f.type==='textarea'?'<textarea'+a+'>'+esc(v)+'</textarea>':'<input type="'+esc(f.type||'text')+'"'+a+' value="'+esc(v)+'" '+(f.type==='number'?'min="0" step="'+(f.step||1)+'" '+(f.max!=null?'max="'+f.max+'"':''):'')+'>')+'</label>'
+}
+function modal(x,detail=false){
+ const d=document.createElement('div'),v=s.views[key],user=key==='users',a=x?.edit||v.add,b=x?.values||{}
+ d.className='modal'
+ let info=x?table(Object.entries(x.data).map(([Field,Value])=>({data:{Field,Value}})),false):''
+ if(x&&key==='transcripts'&&x.values.status!=='Requested'&&x.data.Status==='Issued')info+=table(s.views.grades.rows.filter(g=>g.values.student===b.student&&g.data.Status==='Published'),false)
+ let form=''
+ if(!detail&&user)form='<label class="field">Username<input name="username" required '+(x?'readonly':'')+' value="'+esc(x?.id)+'"></label>'+field({key:'role',label:'Portal role',options:Object.keys(portals).map(k=>[k,title(k)])},b.role)+'<div id="person"></div>'+field({key:'enabled',label:'Access',options:[[1,'Active'],[0,'Suspended']]},b.enabled??1)+field({key:'password',type:'password',label:x?'New password (blank keeps current)':'Password · minimum 10 characters',optional:!!x},'')
+ else if(!detail)form=a.keys.map(k=>{const f=v.fields.find(f=>f.key===k);return field(f,b[k]??(k==='term'?term:''))}).join('')+field({key:'status',label:'Workflow status',options:a.states},a.states.includes(x?.data.Status)?x.data.Status:a.states[0])
+ d.innerHTML='<section class="dialog"><div class="dialogheader"><h2>'+esc(v.title)+' '+esc(x?.id)+'</h2>'+button('Close','close')+'</div>'+(detail?info: x?'<details '+(key==='proposals'?'open':'')+'><summary class="panelbody">Review record</summary>'+info+'</details>':'')+'<form>'+(detail?'':'<div class="dialogform">'+form+'</div>')+'<div class="error"></div><div class="dialogfooter">'+(detail?button('Print / PDF','one'):'<button class="btn primary">Save</button>')+'</div></form></section>'
+ document.body.append(d);const f=d.querySelector('form')
+ if(detail){d.querySelector('[data-a=one]').onclick=()=>print(info);return}
+ if(user){const change=()=>{const people=s.people[f.elements.role.value];d.querySelector('#person').innerHTML=people?field({key:'person',label:'Linked identity',options:people},b.person):''};f.elements.role.onchange=change;change()}
+ f.onsubmit=async e=>{e.preventDefault();const values=Object.fromEntries(new FormData(f)),status=values.status;delete values.status
+ try{s=await api(user?'account':'save',user?{id:x?.id,...values,enabled:+values.enabled,person:values.person||''}:{key,id:x?.id,values,status});d.remove();query=filter='';page=x?page:Math.max(0,Math.ceil(s.views[key].rows.length/25)-1);render();notice('Saved · '+s.saved)}catch(e){const z=d.querySelector('.error');z.textContent=e.message;z.scrollIntoView()}}
+}
+document.addEventListener('click',async e=>{const a=e.target.closest('[data-a]')?.dataset.a;if(!a)return;const [action,id]=a.split(':')
+ try{switch(action){
+ case 'portal':return picker(id)
+ case 'help':return picker()
+ case 'dismiss':return e.target.closest('dialog').close()
+ case 'manual':e.target.closest('dialog').close();return login(id)
+ case 'quick':{
+ if(root.inert)return
+ const r=id.replace(/[0-9]+$/,'')
+ root.inert=true;e.target.closest('dialog')?.close()
+ try{s=await api('login',{role:r,username:id,password:'Demo-'+id+'-26!'});if(s.alternate){term=s.alternate;s=await api('state')}go('')}finally{root.inert=false}
+ return}
+ case 'reset':if(confirm('Reset all current demo records and accounts?')){s=await api('reset');go('')}return
+ case 'backup':return download(JSON.stringify(await api('backup')), 'campus.json','application/json')
+ case 'sort':sortDir=sortKey===id?-sortDir:1;sortKey=id;page=0;return draw()
+ case 'excel':return excel()
+ case 'home':return home()
+ case 'out':await api('logout');return home()
+ case 'menu':return document.querySelector('.sidebar').classList.toggle('open')
+ case 'unit':go('staff');query=id;document.querySelector('#q').value=id;return draw()
+ case 'go':return go(id)
+ case 'refresh':s=await api('state');return go(key)
+ case 'switch':term=id;s=await api('state');return go('')
+ case 'create':go(id);return modal()
+ case 'roll':return takeRoll(id)
+ case 'rules':return rulesForm()
+ case 'new':return modal()
+ case 'collect':{const x=s.views.invoices.rows.find(r=>r.id===id);go('payments');modal();const f=document.querySelector('.modal form');f.elements.invoice.value=id;f.elements.amount.value=x.data['Due PKR'];f.elements.date.value='2026-12-24';return}
+ case 'generate':{let month;if(key==='payroll'){month=prompt('Salary month (YYYY-MM) · PKR 15,000 allowance and PKR 10,000 deduction per employee',term.startsWith('Fall')?'2026-11':'2026-05');if(!month)return}else if(!confirm('Issue PKR 87,500 per registered student with no challan for this semester?'))return;s=await api('generate',{key,month});go(key);notice(s.saved);return}
+ case 'edit':case 'detail':return modal(s.views[key].rows.find(x=>x.id===id),action==='detail')
+ case 'close':return document.querySelector('.modal')?.remove()
+ case 'csv':return csv()
+ case 'print':return print(table(rows(),false))
+ case 'prev':page--;return draw()
+ case 'next':page++;return draw()
+ case 'batch':if(confirm('Process every eligible result in this class, including rows outside the search filter?')){s=await api('batch',{offering:document.querySelector('#course').value});go(key);notice('Class marks processed')}break
+ }}catch(e){notice(e.message)}})
+document.addEventListener('change',async e=>{if(e.target.id==='term'){try{s=await api('state',{term:e.target.value});term=s.term;go(key)}catch(e){notice(e.message)}}})
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelector('.modal')?.remove()})
+function download(data,name,type){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
+function excel(a=rows(),filename=key){
+if(!a.length)return notice('No matching rows')
+const cols=Object.keys(a[0].data)
+download('<?xml version="1.0"?><Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet" xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"><Worksheet ss:Name="Report"><Table>'+[cols,...a.map(x=>cols.map(c=>x.data[c]))].map(row=>'<Row>'+row.map(v=>'<Cell><Data ss:Type="'+(typeof v==='number'?'Number':'String')+'">'+esc(v)+'</Data></Cell>').join('')+'</Row>').join('')+'</Table></Worksheet></Workbook>',filename+'.xml','application/vnd.ms-excel')}
+directory().then(async x=>{portals=x;if(sessionStorage.ums){try{s=await api('state');go('');return}catch{}}home()}).catch(()=>root.textContent='Unable to open the portal directory. Please reload.')
+;
+// Read-only recipes. Only the authenticated snapshot supplies records.
+function recipes(s){
+ const library={
+  chairman:'fees departments compare progress staff money attendance performance pipeline',
+  vc:'proposals departments compare performance money notes staff progress',
+  admin:'requests users suspended cases activity departments compare',
+  dean:'proposals performance actions register attendance quality eligibility',
+  hod:'verify attendance register eligibility pending proposals roster offerings',
+  curriculum:'implement subjects offerings outcomes quality proposals',
+  teacher:'attendance grade register eligibility pending classes actions marks',
+  student:'ineligible eligibility register attendance assignments results fees requests',
+  finance:'fees collections payroll ledger budgets waivers',
+  hr:'leave salaries employees payroll reviews',
+  registrar:'applications enrolled students certificates clearance',
+  exams:'publish pending eligibility schedule rechecks',
+  affairs:'requests grievances cases changes risk',
+  library:'overdue loans holds books',
+  campus:'bookings hostel passes events sales',
+  supply:'purchase stock variance orders',
+  research:'quality research ethics grants publications'
+ }
+ const by=(...states)=>r=>states.includes(r.Status)
+ const recipes={
+  register:['My attendance records','attendance',null,'class attendance|attendance records|attendance report|hazri'],
+  grievances:['Open grievances','requests',r=>r.Service==='Grievance'&&['Submitted','In review'].includes(r.Status)],
+  attendance:['Attendance below 80%','attendance',r=>Number(r['Attendance %'])<80,'low attendance|short attendance|kam hazri|attendance shortage'],
+  eligibility:['Student eligibility','eligibility',null,'eligibility|am i eligible|meri eligibility|exam eligibility'],
+  ineligible:['Not eligible','eligibility',by('Not eligible'),'ineligible students'],
+  pending:['Pending eligibility','eligibility',by('Pending'),'pending eligibility requirements'],
+  verify:['Marks awaiting verification','grades',by('Submitted'),'submitted marks'],
+  publish:['Marks ready to publish','grades',by('Verified'),'verified marks'],
+  marks:['Draft and returned marks','grades',by('Draft','Returned')],
+  results:['Published results','grades',by('Published'),'my results|mere results'],
+  grade:['Assignments to grade','submissions',by('Submitted'),'ungraded submissions'],
+  assignments:['Open assignments','assignments',by('Open')],
+  actions:['Open academic actions','actions',r=>r.Status!=='Closed'],
+  classes:['My classes','offerings'],roster:['Class rosters','roster'],offerings:['Semester offerings','offerings'],
+  proposals:['Pending curriculum approvals','proposals',by('Submitted','Department endorsed'),'pending proposals'],
+  implement:['Approved subjects to implement','proposals',by('Dean approved')],
+  outcomes:['Outcome attainment','outcomes'],subjects:['Subject catalogue','subjects'],
+  quality:['Open corrective actions','m12_3',r=>r.Status!=='Closed'],
+  performance:['Academic performance by subject','performance',null,'subject performance'],
+  compare:['Compare semesters','compare',null,'semester comparison'],
+  departments:['Department performance','departments',null,'compare departments|department wise performance'],
+  money:['Financial overview','money',null,'finance summary|financial summary'],
+  progress:['Student progress','progress'],staff:['Staff performance','staff'],pipeline:['Admissions by programme','pipeline'],
+  notes:['Note sheets','m8_1'],users:['User accounts','users'],suspended:['Suspended accounts','users',by('Suspended')],
+  activity:['Activity log','audit'],requests:['Unresolved requests','requests',by('Submitted','In review'),'pending requests|open requests'],
+  cases:['Open conduct cases','cases',r=>r.Status!=='Closed'],changes:['Pending add drop requests','m5_3',by('Submitted')],
+  risk:['Open risk alerts','m5_0',r=>r.Status!=='Resolved'],
+  fees:['Outstanding fees','invoices',r=>r['Due PKR']>0,'fee defaulters|unpaid fees|fee balance|baqi fees|pending fees'],
+  collections:['Fee collections','payments',by('Received'),'fees received|fee collection'],
+  payroll:['Approved payroll awaiting payment','payroll',by('Approved'),'approved salaries|pending payroll'],
+  ledger:['Posted ledger','ledger'],budgets:['Department budgets','budgets'],waivers:['Pending waivers','waivers',by('Submitted')],
+  leave:['Pending leave requests','leave',by('Submitted'),'pending faculty leave requests|leave requests'],
+  salaries:['Draft salaries','payroll',by('Draft')],employees:['Faculty directory','teachers',null,'employee list|teachers'],
+  reviews:['Staff reviews','staffReviews'],applications:['New applications','applications',by('Submitted')],
+  enrolled:['Registered students','registrations',by('Registered'),'semester enrolment|enrolment'],
+  students:['Student directory','students'],certificates:['Certificate requests','requests',r=>r.Service==='Certificate'],
+  clearance:['Pending clearance','clearance',by('Requested')],schedule:['Scheduled exams','exams',by('Scheduled')],
+  rechecks:['Recheck requests','requests',r=>r.Service==='Recheck'],
+  overdue:['Overdue books','m13_1',r=>r.Status==='Issued'&&r['Due date']&&r['Due date']<campusDay()],
+  loans:['Issued books','m13_1',by('Issued')],holds:['Pending holds','m13_2',by('Requested')],books:['Book catalogue','m13_0'],
+  bookings:['Pending bookings','m10_0',by('Requested')],hostel:['Hostel requests','m10_1',by('Requested')],
+  passes:['Transport requests','m10_2',by('Requested')],events:['Campus events','m10_3'],sales:['Paid sales','m14_1',by('Paid')],
+  purchase:['Pending purchase requests','m15_0',by('Submitted'),'purchase requests awaiting approval'],
+  stock:['Low stock','m16_1',r=>r.Stock==='Reorder'],variance:['Delivery discrepancies','m17_0',r=>Number(r.Variance)!==0],
+  orders:['Issued purchase orders','m15_3',by('Issued')],research:['Submitted proposals','m11_0',by('Submitted')],
+  ethics:['Pending ethics reviews','m11_1',by('Submitted','Under review')],grants:['Active grants','m11_3',by('Active')],
+  publications:['Verified publications','m11_2',by('Verified')]
+ }
+ return (library[s.role]||'').split(' ').map(k=>[k,...recipes[k]]).filter(x=>Object.hasOwn(s.views,x[2]))
+}
+function campusDay(){return new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Karachi'}).format(new Date())}
+function interpret(s,query){
+ const clean=t=>t.toLowerCase().replace(/[?!,؟]/g,'').replace(/\.$/,'').replace(/([a-z])[-–]([a-z])/g,'$1 $2').replace(/\s+/g,' ').trim()
+ let q=clean(query).replace(/^(please )?(show me |show |list |generate |give me |get |find |display )?(a |the )?(report (of|for) )?/,'').replace(/ (report|dikhao|please)$/,'')
+ const phrases={
+  'حاضری دکھائیں':'my attendance records', 'کم حاضری':'low attendance','اہلیت':'eligibility',
+  'میری اہلیت':'eligibility','بقایاجات':'outstanding fees','باقی فیس':'outstanding fees',
+  'چھٹی کی درخواستیں':'pending leave requests','زیر التوا درخواستیں':'unresolved requests',
+  'سمسٹر کا موازنہ':'compare semesters','نتائج':'published results',
+  'my attendance':'my attendance records','attendance':'my attendance records',
+  'students below 80% attendance':'attendance below 80%',
+  'students with attendance less than 80 percent':'attendance below 80%',
+  'pending curriculum proposals':'pending curriculum approvals',
+  'students who are not eligible':'not eligible','unresolved student complaints':'open grievances'
+ }
+ if(Object.hasOwn(phrases,q))q=phrases[q]
+ q=q.replace(/^(?:students )?(below|above|under|over) (\d+)%? attendance$/,'attendance $1 $2%').replace(/ percent$/,'%').replace(/^(?:hazri|attendance) (\d+)%? se kam$/,'attendance below $1%').replace(/^حاضری (\d+)%? سے کم$/,'attendance below $1%')
+ const a=q.match(/^(?:(?:all )?students (?:with |whose )?(?:an? )?)?(?:my |class )?(?:attendance|hazri)(?: is)? (below|under|less than|above|over|<|>) *(\d+(?:[.]\d+)?) *%?$/)
+ for(const [id,name,k,where,aliases] of recipes(s)){
+  let label=name, filter=where
+  if(id==='attendance'&&a){
+   const n=Number(a[2]);if(n>100)return null
+   const below=!['above','over','>'].includes(a[1])
+   label='Attendance '+(below?'below ':'above ')+n+'%'
+   filter=x=>below?+x['Attendance %']<n:+x['Attendance %']>n
+  }else if(![name,...(aliases||'').split('|')].filter(Boolean).some(t=>clean(t)===q))continue
+  const data=s.views[k].rows.map(x=>x.data)
+  return {id,k,label,records:filter?data.filter(filter):data,total:data.length}
+ }
+ return null
+}
+function reportSummary(report){
+ const a=report.records
+ const field=({fees:'Due PKR',collections:'Payment (PKR)',payroll:'Net PKR',salaries:'Net PKR',sales:'Total PKR'})[report.id]
+ const sum=field&&a.length?' · PKR '+a.reduce((n,x)=>n+Number(x[field]),0).toLocaleString('en-PK',{maximumFractionDigits:2}):''
+ const people=report.id==='attendance'?' · '+new Set(a.map(r=>r.Student)).size+' distinct students':''
+ return a.length+' of '+report.total+' rows'+people+sum
+}
+function reportChart(report){
+ const data=report.records
+ if(!data.length)return ''
+ const col=report.id==='attendance'?'Attendance band':['Status','Section','Department','Registration','Semester'].find(k=>data.some(x=>x[k]))
+ const values=new Map()
+ if(col)for(const row of data){const name=col==='Attendance band'?(['Under 60%','60–69%','70–79%','80–89%','90–100%'][Math.max(0,Math.min(4,Math.floor(row['Attendance %']/10)-5))]):row[col]||'Unknown';values.set(name,(values.get(name)||0)+1)}
+ else for(const row of data){
+  const val=Number(row['Attendance %']??row.PKR??row.Applications)
+  if(Number.isFinite(val))values.set(row.Subject||row.Measure||row.Programme,val)
+ }
+ const list=[...values].sort((a,b)=>b[1]-a[1]).slice(0,6),max=Math.max(1,...list.map(x=>Math.abs(x[1])))
+ if(!list.length)return ''
+ return '<div class="fiChart"><b>'+esc(col?'Rows by '+col.toLowerCase():report.k==='money'?'Amount in PKR · bar length shows magnitude':report.k==='performance'?'Attendance %':'Applications')+(values.size>6?' · top 6':'')+'</b>'+list.map(([n,v])=>'<div><span>'+esc(n)+'</span><i><em style="width:'+100*Math.abs(v)/max+'%"></em></i><strong>'+v.toLocaleString()+'</strong></div>').join('')+'</div>'
+}
+function mountReports(host){
+ const menu=recipes(s)
+ if(!menu.length)return
+ const panel=document.createElement('section')
+ panel.className='fiPanel no-print'
+ host.before(panel)
+ const storeKey='fine-reports-v1/'+(typeof local!=='undefined'&&local?'local':'shared')+'/'+s.role+'/'+s.username+'/'+term
+ let pref=null
+ try{pref=JSON.parse(localStorage.getItem(storeKey))}catch{}
+ const alert=interpret(s,menu[0][1])
+ let delta=''
+ try{
+  const slot=storeKey+'/count',old=sessionStorage.getItem(slot),n=alert.records.length
+  if(old!==null && n!==Number(old))delta=' ('+(n>Number(old)?'+':'')+(n-Number(old))+' since last view)'
+  sessionStorage.setItem(slot,String(n))
+ }catch{}
+ panel.innerHTML='<div class="fiHead"><button type="button" class="fiToggle" aria-expanded="false"><span class="fiIcon">✦</span><strong>Report assistant</strong><span class="fiOpen">Open +</span></button><button class="fiFlag" type="button">'+esc(alert.label)+' · '+alert.records.length+' rows'+esc(delta)+'</button></div>'+
+ '<div class="fiBody" hidden><div class="fiIntro">'+esc(title(s.role))+' · '+esc(term)+' · Guided commands · Read only</div>'+
+ '<form class="fiAsk"><input maxlength="155" dir="auto" aria-label="Report command" required placeholder="Try: '+esc(menu[0][1])+'"><button class="btn primary">Run report</button></form>'+
+ '<div class="fiChoices">'+menu.map(([id,name])=>'<button type="button" data-report="'+id+'">'+esc(name)+'</button>').join('')+'</div>'+
+ '<div class="fiSchedule"></div><div class="fiOutput" aria-live="polite"></div></div>'
+ const $=q=>panel.querySelector(q),input=$('.fiAsk input'),output=$('.fiOutput'),schedule=$('.fiSchedule')
+ function expand(open=true){$('.fiBody').hidden=!open;$('.fiToggle').setAttribute('aria-expanded',String(open));$('.fiOpen').textContent=open?'Close −':'Open +'}
+ $('.fiToggle').onclick=()=>{expand($('.fiBody').hidden);if(!$('.fiBody').hidden)input.focus()}
+ function setPref(p){
+  try{if(p)localStorage.setItem(storeKey,JSON.stringify(p));else localStorage.removeItem(storeKey);pref=p;drawSchedule()}catch{notice('Browser storage is unavailable.')}
+ }
+ function drawSchedule(){
+  schedule.innerHTML=pref?'<span>'+esc(pref.days===7?'Weekly':'Daily')+' on overview · '+esc(pref.label)+' · last run '+esc(pref.last)+'</span> <button class="btn sm">Remove</button>':''
+  if(pref)schedule.querySelector('button').onclick=()=>setPref(null)
+ }
+ function run(q,automatic=false){
+  expand();input.value=q
+  const r=interpret(s,q)
+  if(!r){output.innerHTML='<p role="alert">Choose a suggested report for this portal. Use the semester menu above to change the date range.</p>';return}
+  const source=s.views[r.k].title
+  output.innerHTML='<div class="fiResult"><div class="fiIntro">'+(automatic?'Scheduled report · ':'')+esc(source)+' · '+esc(campusDay())+'</div><h2>'+esc(r.label)+'</h2><p>'+esc(reportSummary(r))+'</p>'+reportChart(r)+
+   '<div class="fiActions"><input aria-label="Filter results" placeholder="Filter by name, ID or any value"><button class="btn sm" data-f="csv">CSV</button><button class="btn sm" data-f="excel">Excel XML</button><button class="btn sm" data-f="print">Print / PDF</button><button class="btn sm" data-f="source">Open register</button></div><p class="fiCount"></p><div class="fiTable"></div>'+
+   '<div class="fiActions"><label>Run on overview <select aria-label="Repeat report"><option value="1">Daily</option><option value="7">Weekly</option></select></label><button class="btn sm" data-f="save">Save schedule</button></div><small>One schedule per account and semester in this browser. Runs on the next overview visit when due. No email is sent.</small></div>'
+  const search=$('.fiActions input'),act=f=>$('[data-f="'+f+'"]')
+  let list=[]
+  function filterList(){
+   const q=search.value.toLowerCase().trim()
+   list=r.records.filter(x=>Object.values(x).join(' ').toLowerCase().includes(q)).map(data=>({data}))
+   $('.fiTable').innerHTML=table(list,false)
+   $('.fiCount').textContent=list.length+' rows in table and export · Summary above covers the full report.'
+   for(const f of ['csv','excel','print'])act(f).disabled=!list.length
+  }
+  search.oninput=filterList;filterList()
+  act('csv').onclick=()=>csv(list,r.id)
+  act('excel').onclick=()=>excel(list,r.id+'-'+term)
+  act('print').onclick=()=>print('<p>'+esc(source)+' · '+list.length+' rows · '+esc(campusDay())+(search.value?' · Filter '+esc(search.value):'')+'</p>'+table(list,false),r.label)
+  act('source').onclick=()=>go(r.k)
+  act('save').onclick=()=>setPref({label:r.label,last:campusDay(),days:Number($('.fiActions select').value)})
+ }
+ $('.fiFlag').onclick=()=>run(alert.label)
+ $('.fiAsk').onsubmit=e=>{e.preventDefault();run(input.value)}
+ panel.querySelectorAll('[data-report]').forEach(b=>b.onclick=()=>run(menu.find(x=>x[0]===b.dataset.report)[1]))
+ drawSchedule()
+ if(!key&&pref&&[1,7].includes(pref.days)&&Date.parse(campusDay())-Date.parse(pref.last)>=pref.days*86400000&&interpret(s,pref.label)){
+  run(pref.label,true);setPref({...pref,last:campusDay()})
+ }
+}
+})();</script></body></html>

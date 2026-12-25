@@ -1,0 +1,178 @@
+FINE UMS INTELLIGENCE   |   Reporting assistant   |   Demo release
+
+Preview
+Extract the ZIP. Open fineums.html in a modern browser. When opened directly
+the file uses local demo mode. Use fictional data. Select Teacher, click
+Report assistant and type "Show students with attendance below 80%".
+Try 70% to change the threshold. Filter by student ID. The summary and chart
+cover the whole report. Only the filtered table goes to CSV, Excel XML or
+Print / PDF. For PDF choose Save as PDF in the print window. Open register
+takes you to the original module without the assistant's filters.
+
+Automation
+The badge shows the first report's count. A change shows when the dashboard
+renders again in the same tab. Refresh to pick up work by other users.
+Daily and weekly schedules re-run the selected report on the next Overview
+visit when due, by Pakistan date. The first run is the day you save it.
+The schedule stores the report and threshold, not the table's text filter.
+One schedule per browser, mode, account, role and semester. Saving a new one
+replaces the previous one. Use Remove to cancel. No jobs run while closed.
+No email, paid API or AI model is connected. Commands are read-only rules.
+Try "hazri 80 se kam", "meri eligibility dikhao" or "حاضری 80 سے کم".
+Only selected phrases are recognised. Use the buttons for reliable results.
+See COMMANDS.txt for all available report buttons.
+
+Update the working Vercel demo
+Keep the previous source ZIP. In the existing fineums GitHub repository on
+main, upload fineums.html at the root and commit. Leave vercel.json in place.
+This updates the deployed client only. To keep the developer source current,
+also commit the updated scripts, styles, tests and instructions from this ZIP.
+Anyone using the same shared demo can change the fictional records.
+Once Ready, check https://fineums.vercel.app/ in a fresh tab and sign in.
+For rollback restore the prior fineums.html from the original archive.
+The original Sites frontend is separate. No backend change is needed.
+
+Developer checks
+Run npm test and npm run test:reports. Report recipes, parsing, summaries
+and dashboard controls live in intelligence.js. Both builders include it.
+panel-test.cjs uses a simulated DOM. Check the actual browser layout, file
+downloads and printing on the target device before presenting.
+
+Chairman
+  - Outstanding fees
+  - Department performance
+  - Compare semesters
+  - Student progress
+  - Staff performance
+  - Financial overview
+  - Attendance below 80%
+  - Academic performance by subject
+  - Admissions by programme
+
+Student
+  - Not eligible
+  - Student eligibility
+  - My attendance records
+  - Attendance below 80%
+  - Open assignments
+  - Published results
+  - Outstanding fees
+  - Unresolved requests
+
+Teacher
+  - Attendance below 80%
+  - Assignments to grade
+  - My attendance records
+  - Student eligibility
+  - Pending eligibility
+  - My classes
+  - Open academic actions
+  - Draft and returned marks
+
+Head of Department
+  - Marks awaiting verification
+  - Attendance below 80%
+  - My attendance records
+  - Student eligibility
+  - Pending eligibility
+  - Pending curriculum approvals
+  - Class rosters
+  - Semester offerings
+
+Dean
+  - Pending curriculum approvals
+  - Academic performance by subject
+  - Open academic actions
+  - My attendance records
+  - Attendance below 80%
+  - Open corrective actions
+  - Student eligibility
+
+Examinations
+  - Marks ready to publish
+  - Pending eligibility
+  - Student eligibility
+  - Scheduled exams
+  - Recheck requests
+
+Student Affairs
+  - Unresolved requests
+  - Open grievances
+  - Open conduct cases
+  - Pending add drop requests
+  - Open risk alerts
+
+Registrar
+  - New applications
+  - Registered students
+  - Student directory
+  - Certificate requests
+  - Pending clearance
+
+Curriculum Office
+  - Approved subjects to implement
+  - Subject catalogue
+  - Semester offerings
+  - Outcome attainment
+  - Open corrective actions
+  - Pending curriculum approvals
+
+Finance
+  - Outstanding fees
+  - Fee collections
+  - Approved payroll awaiting payment
+  - Posted ledger
+  - Department budgets
+  - Pending waivers
+
+Human Resources
+  - Pending leave requests
+  - Draft salaries
+  - Faculty directory
+  - Approved payroll awaiting payment
+  - Staff reviews
+
+Administration
+  - Unresolved requests
+  - User accounts
+  - Suspended accounts
+  - Open conduct cases
+  - Activity log
+  - Department performance
+  - Compare semesters
+
+Vice Chancellor
+  - Pending curriculum approvals
+  - Department performance
+  - Compare semesters
+  - Academic performance by subject
+  - Financial overview
+  - Note sheets
+  - Staff performance
+  - Student progress
+
+Library
+  - Overdue books
+  - Issued books
+  - Pending holds
+  - Book catalogue
+
+Campus Services
+  - Pending bookings
+  - Hostel requests
+  - Transport requests
+  - Campus events
+  - Paid sales
+
+Procurement & Stores
+  - Pending purchase requests
+  - Low stock
+  - Delivery discrepancies
+  - Issued purchase orders
+
+Research & Quality
+  - Open corrective actions
+  - Submitted proposals
+  - Pending ethics reviews
+  - Active grants
+  - Verified publications

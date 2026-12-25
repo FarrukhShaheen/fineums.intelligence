@@ -1,0 +1,2 @@
+CREATE TABLE IF NOT EXISTS campus(id INTEGER PRIMARY KEY, rev INTEGER, payload TEXT);
+CREATE TABLE IF NOT EXISTS sessions(token TEXT PRIMARY KEY, username TEXT, expires INTEGER, version TEXT);

@@ -1,0 +1,9 @@
+
+> test
+> python build.py && node test.cjs
+
+17 portals and form permissions passed
+Grades passed
+Daily attendance, coursework, receipt, admission and batch generation passed
+Sharing, revocation, cases, curriculum, payroll and user reassignment passed
+75 logins, eligibility and reset passed
